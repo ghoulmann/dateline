@@ -1,23 +1,43 @@
 [
   {
-    "id": "Amsterdam",
-    "name": "Amsterdam",
-    "country": "NL",
-    "lat": 52.37,
-    "lon": 4.9,
-    "timezone": "Europe/Amsterdam",
-    "headline": "Rare turtles found inside baggage at Amsterdam airport",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-11-27T13:38:07.000Z",
-    "articleCount": 6,
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+    "headlineUrl": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+    "seendate": "2026-11-28T15:18:21.000Z",
+    "articleCount": 10,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Rare turtles found inside baggage at Amsterdam airport",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T13:38:07.000Z",
+        "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+        "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+        "seendate": "2026-11-28T15:18:21.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+        "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+        "seendate": "2026-11-28T15:18:21.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-28T10:34:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -25,9 +45,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Rare turtles found inside baggage at Amsterdam airport",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T13:38:07.000Z",
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-28T10:34:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -35,9 +55,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Rare turtles found inside baggage at Amsterdam airport",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T13:38:07.000Z",
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-28T10:34:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -45,9 +65,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Rare turtles found inside baggage at Amsterdam airport",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T13:38:07.000Z",
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-28T10:34:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -55,9 +75,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Rare turtles found inside baggage at Amsterdam airport",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T13:38:07.000Z",
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-28T10:34:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -65,14 +85,34 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Rare turtles found inside baggage at Amsterdam airport",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T13:38:07.000Z",
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-28T10:34:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "climate-watch"
+      },
+      {
+        "title": "Gaza’s chess players survive a genocide and rebuild a community",
+        "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
+        "seendate": "2026-11-28T09:41:45.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Gaza’s chess players survive a genocide and rebuild a community",
+        "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
+        "seendate": "2026-11-28T09:41:45.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
@@ -154,59 +194,69 @@
     ]
   },
   {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-    "seendate": "2026-11-28T03:45:58.000Z",
-    "articleCount": 4,
+    "id": "Lima",
+    "name": "Lima",
+    "country": "PE",
+    "lat": -12.05,
+    "lon": -77.04,
+    "timezone": "America/Lima",
+    "headline": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+    "headlineUrl": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+    "seendate": "2026-11-28T14:28:45.000Z",
+    "articleCount": 5,
     "categories": [
-      "armed-conflict"
+      "climate-watch"
     ],
     "articles": [
       {
-        "title": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
-        "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-        "seendate": "2026-11-28T03:45:58.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+        "seendate": "2026-11-28T14:28:45.000Z",
+        "source_domain": "npr.org",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
-        "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-        "seendate": "2026-11-28T03:45:58.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+        "seendate": "2026-11-28T14:28:45.000Z",
+        "source_domain": "npr.org",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "humanitarian"
+        "source_category": "climate-watch"
       },
       {
-        "title": "Israel kills two MSF staff in targeted strike on Gaza clinic",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
-        "seendate": "2026-11-28T01:55:03.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+        "seendate": "2026-11-28T14:28:45.000Z",
+        "source_domain": "npr.org",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "culture-wars"
       },
       {
-        "title": "Israel kills two MSF staff in targeted strike on Gaza clinic",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
-        "seendate": "2026-11-28T01:55:03.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
+        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
+        "seendate": "2026-11-27T15:18:58.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "humanitarian"
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
+        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
+        "seendate": "2026-11-27T15:18:58.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -217,14 +267,35 @@
     "lat": 25.03,
     "lon": 121.56,
     "timezone": "Asia/Taipei",
-    "headline": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-    "headlineUrl": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-    "seendate": "2026-11-27T13:33:49.000Z",
-    "articleCount": 2,
+    "headline": "Taiwan opposition party wins re-election in Taipei mayoral race",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+    "seendate": "2026-11-28T12:36:19.000Z",
+    "articleCount": 4,
     "categories": [
+      "democracy-crisis",
       "armed-conflict"
     ],
     "articles": [
+      {
+        "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+        "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+        "seendate": "2026-11-28T12:36:19.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+        "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+        "seendate": "2026-11-28T12:36:19.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "humanitarian"
+      },
       {
         "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
         "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
@@ -242,6 +313,43 @@
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Beijing",
+    "name": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lon": 116.41,
+    "timezone": "Asia/Shanghai",
+    "headline": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+    "headlineUrl": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+    "seendate": "2026-11-28T15:39:19.000Z",
+    "articleCount": 2,
+    "categories": [
+      "democracy-crisis"
+    ],
+    "articles": [
+      {
+        "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+        "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+        "seendate": "2026-11-28T15:39:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+        "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+        "seendate": "2026-11-28T15:39:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "democracy-crisis"
         ],
         "source_category": "democracy-crisis"
       }
@@ -279,43 +387,6 @@
         "source_domain": "nytimes.com",
         "categories": [
           "democracy-crisis"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-    "headlineUrl": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-    "seendate": "2026-11-27T15:18:58.000Z",
-    "articleCount": 2,
-    "categories": [
-      "climate-watch"
-    ],
-    "articles": [
-      {
-        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-        "seendate": "2026-11-27T15:18:58.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-        "seendate": "2026-11-27T15:18:58.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
         ],
         "source_category": "democracy-crisis"
       }
