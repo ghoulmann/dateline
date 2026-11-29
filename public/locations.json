@@ -1,5 +1,102 @@
 [
   {
+    "id": "Taipei",
+    "name": "Taipei",
+    "country": "TW",
+    "lat": 25.03,
+    "lon": 121.56,
+    "timezone": "Asia/Taipei",
+    "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-11-29T02:17:31.000Z",
+    "articleCount": 8,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:17:31.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:17:31.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:17:31.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:17:31.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:17:31.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:17:31.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
+        "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
+        "seendate": "2026-11-27T13:33:49.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
+        "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
+        "seendate": "2026-11-27T13:33:49.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
     "id": "Gaza",
     "name": "Gaza",
     "country": "PS",
@@ -8,7 +105,7 @@
     "timezone": "Asia/Gaza",
     "headline": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
     "headlineUrl": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-    "seendate": "2026-11-28T17:58:42.000Z",
+    "seendate": "2026-11-28T17:58:43.000Z",
     "articleCount": 8,
     "categories": [
       "armed-conflict"
@@ -17,7 +114,7 @@
       {
         "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
         "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-        "seendate": "2026-11-28T17:58:42.000Z",
+        "seendate": "2026-11-28T17:58:43.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -27,7 +124,7 @@
       {
         "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
         "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-        "seendate": "2026-11-28T17:58:42.000Z",
+        "seendate": "2026-11-28T17:58:43.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -88,83 +185,6 @@
         "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
         "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
         "seendate": "2026-11-28T10:34:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-11-27T18:42:50.000Z",
-    "articleCount": 6,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T18:42:50.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T18:42:50.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T18:42:50.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T18:42:50.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T18:42:50.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-27T18:42:50.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -288,6 +308,80 @@
     ]
   },
   {
+    "id": "Moscow",
+    "name": "Moscow",
+    "country": "RU",
+    "lat": 55.75,
+    "lon": 37.62,
+    "timezone": "Europe/Moscow",
+    "headline": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+    "seendate": "2026-11-29T10:50:38.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+        "seendate": "2026-11-29T10:50:38.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+        "seendate": "2026-11-29T10:50:38.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Madrid",
+    "name": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lon": -3.7,
+    "timezone": "Europe/Madrid",
+    "headline": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+    "headlineUrl": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+    "seendate": "2026-11-29T07:13:27.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+        "seendate": "2026-11-29T07:13:27.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+        "seendate": "2026-11-29T07:13:27.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
     "id": "Beijing",
     "name": "Beijing",
     "country": "CN",
@@ -356,43 +450,6 @@
         "source_domain": "nytimes.com",
         "categories": [
           "democracy-crisis"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Taipei",
-    "name": "Taipei",
-    "country": "TW",
-    "lat": 25.03,
-    "lon": 121.56,
-    "timezone": "Asia/Taipei",
-    "headline": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-    "headlineUrl": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-    "seendate": "2026-11-27T13:33:49.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-        "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-        "seendate": "2026-11-27T13:33:49.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-        "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-        "seendate": "2026-11-27T13:33:49.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
         ],
         "source_category": "democracy-crisis"
       }
