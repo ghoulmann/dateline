@@ -8,8 +8,8 @@
     "timezone": "Asia/Gaza",
     "headline": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
     "headlineUrl": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-    "seendate": "2026-11-28T15:18:21.000Z",
-    "articleCount": 10,
+    "seendate": "2026-11-28T17:58:42.000Z",
+    "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
@@ -17,7 +17,7 @@
       {
         "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
         "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-        "seendate": "2026-11-28T15:18:21.000Z",
+        "seendate": "2026-11-28T17:58:42.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -27,7 +27,7 @@
       {
         "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
         "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-        "seendate": "2026-11-28T15:18:21.000Z",
+        "seendate": "2026-11-28T17:58:42.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -93,26 +93,6 @@
           "armed-conflict"
         ],
         "source_category": "climate-watch"
-      },
-      {
-        "title": "Gaza’s chess players survive a genocide and rebuild a community",
-        "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-        "seendate": "2026-11-28T09:41:45.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Gaza’s chess players survive a genocide and rebuild a community",
-        "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-        "seendate": "2026-11-28T09:41:45.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
       }
     ]
   },
@@ -261,60 +241,49 @@
     ]
   },
   {
-    "id": "Taipei",
-    "name": "Taipei",
-    "country": "TW",
-    "lat": 25.03,
-    "lon": 121.56,
-    "timezone": "Asia/Taipei",
-    "headline": "Taiwan opposition party wins re-election in Taipei mayoral race",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-    "seendate": "2026-11-28T12:36:19.000Z",
-    "articleCount": 4,
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
+    "headlineUrl": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+    "seendate": "2026-11-28T22:30:32.000Z",
+    "articleCount": 3,
     "categories": [
-      "democracy-crisis",
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-        "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-        "seendate": "2026-11-28T12:36:19.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-        "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-        "seendate": "2026-11-28T12:36:19.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-        "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-        "seendate": "2026-11-27T13:33:49.000Z",
-        "source_domain": "nytimes.com",
+        "title": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+        "seendate": "2026-11-28T22:30:32.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "political-repression"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-        "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-        "seendate": "2026-11-27T13:33:49.000Z",
-        "source_domain": "nytimes.com",
+        "title": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+        "seendate": "2026-11-28T22:30:32.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "democracy-crisis"
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+        "seendate": "2026-11-28T22:30:32.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
       }
     ]
   },
@@ -387,6 +356,43 @@
         "source_domain": "nytimes.com",
         "categories": [
           "democracy-crisis"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Taipei",
+    "name": "Taipei",
+    "country": "TW",
+    "lat": 25.03,
+    "lon": 121.56,
+    "timezone": "Asia/Taipei",
+    "headline": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
+    "headlineUrl": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
+    "seendate": "2026-11-27T13:33:49.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
+        "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
+        "seendate": "2026-11-27T13:33:49.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
+        "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
+        "seendate": "2026-11-27T13:33:49.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
         ],
         "source_category": "democracy-crisis"
       }
@@ -504,24 +510,24 @@
     ]
   },
   {
-    "id": "Quito",
-    "name": "Quito",
-    "country": "EC",
-    "lat": -0.18,
-    "lon": -78.47,
-    "timezone": "America/Guayaquil",
-    "headline": "‘Friday Night Lights,’ ‘Mosquito Bowl’ author says America has lost the Greatest Generation&apos;s sense of duty",
-    "headlineUrl": "https://www.foxnews.com/entertainment/friday-night-lights-mosquito-bowl-author-says-america-has-lost-greatest-generations-sense-duty",
-    "seendate": "2026-11-25T16:00:26.000Z",
+    "id": "Chicago",
+    "name": "Chicago",
+    "country": "US",
+    "lat": 41.88,
+    "lon": -87.63,
+    "timezone": "America/Chicago",
+    "headline": "‘Chicago Fire’ star Anthony Ferraris was nearly killed battling a blaze in real life",
+    "headlineUrl": "https://www.foxnews.com/entertainment/chicago-fire-star-anthony-ferraris-nearly-killed-battling-blaze-real-life",
+    "seendate": "2026-11-28T19:00:05.000Z",
     "articleCount": 1,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "‘Friday Night Lights,’ ‘Mosquito Bowl’ author says America has lost the Greatest Generation&apos;s sense of duty",
-        "url": "https://www.foxnews.com/entertainment/friday-night-lights-mosquito-bowl-author-says-america-has-lost-greatest-generations-sense-duty",
-        "seendate": "2026-11-25T16:00:26.000Z",
+        "title": "‘Chicago Fire’ star Anthony Ferraris was nearly killed battling a blaze in real life",
+        "url": "https://www.foxnews.com/entertainment/chicago-fire-star-anthony-ferraris-nearly-killed-battling-blaze-real-life",
+        "seendate": "2026-11-28T19:00:05.000Z",
         "source_domain": "foxnews.com",
         "categories": [
           "armed-conflict"
