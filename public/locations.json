@@ -194,138 +194,101 @@
     ]
   },
   {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-    "headlineUrl": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-    "seendate": "2026-11-28T14:28:45.000Z",
-    "articleCount": 5,
+    "id": "Los Angeles",
+    "name": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lon": -118.24,
+    "timezone": "America/Los_Angeles",
+    "headline": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-11-29T02:00:28.000Z",
+    "articleCount": 6,
     "categories": [
-      "climate-watch"
+      "natural-disaster"
     ],
     "articles": [
       {
-        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-        "seendate": "2026-11-28T14:28:45.000Z",
-        "source_domain": "npr.org",
+        "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+        "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:00:28.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
-          "climate-watch"
+          "natural-disaster"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+        "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:00:28.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+        "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:00:28.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "natural-disaster"
         ],
         "source_category": "natural-disaster"
       },
       {
-        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-        "seendate": "2026-11-28T14:28:45.000Z",
-        "source_domain": "npr.org",
+        "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+        "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:00:28.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
-          "climate-watch"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-        "seendate": "2026-11-28T14:28:45.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "culture-wars"
-      },
-      {
-        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-        "seendate": "2026-11-27T15:18:58.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
+          "natural-disaster"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-        "seendate": "2026-11-27T15:18:58.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+        "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:00:28.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
-          "climate-watch"
+          "natural-disaster"
         ],
         "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
-    "headlineUrl": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-    "seendate": "2026-11-28T22:30:32.000Z",
-    "articleCount": 3,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-        "seendate": "2026-11-28T22:30:32.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
       },
       {
-        "title": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-        "seendate": "2026-11-28T22:30:32.000Z",
-        "source_domain": "npr.org",
+        "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+        "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-11-29T02:00:28.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
-          "armed-conflict"
+          "natural-disaster"
         ],
         "source_category": "climate-watch"
-      },
-      {
-        "title": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-        "seendate": "2026-11-28T22:30:32.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
       }
     ]
   },
   {
-    "id": "Moscow",
-    "name": "Moscow",
-    "country": "RU",
-    "lat": 55.75,
-    "lon": 37.62,
-    "timezone": "Europe/Moscow",
-    "headline": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-    "seendate": "2026-11-29T10:50:38.000Z",
+    "id": "Jerusalem",
+    "name": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lon": 35.23,
+    "timezone": "Asia/Jerusalem",
+    "headline": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+    "seendate": "2026-11-29T17:10:25.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-        "seendate": "2026-11-29T10:50:38.000Z",
+        "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+        "seendate": "2026-11-29T17:10:25.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -333,9 +296,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-        "seendate": "2026-11-29T10:50:38.000Z",
+        "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+        "seendate": "2026-11-29T17:10:25.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -351,31 +314,31 @@
     "lat": 40.42,
     "lon": -3.7,
     "timezone": "Europe/Madrid",
-    "headline": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
-    "headlineUrl": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
-    "seendate": "2026-11-29T07:13:27.000Z",
+    "headline": "What voters in Madrid say they want from Spain’s election",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
+    "seendate": "2026-11-29T16:51:23.000Z",
     "articleCount": 2,
     "categories": [
-      "armed-conflict"
+      "democracy-crisis"
     ],
     "articles": [
       {
-        "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
-        "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
-        "seendate": "2026-11-29T07:13:27.000Z",
+        "title": "What voters in Madrid say they want from Spain’s election",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
+        "seendate": "2026-11-29T16:51:23.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
-          "armed-conflict"
+          "democracy-crisis"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
-        "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
-        "seendate": "2026-11-29T07:13:27.000Z",
+        "title": "What voters in Madrid say they want from Spain’s election",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
+        "seendate": "2026-11-29T16:51:23.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
-          "armed-conflict"
+          "democracy-crisis"
         ],
         "source_category": "humanitarian"
       }
@@ -456,6 +419,43 @@
     ]
   },
   {
+    "id": "Lima",
+    "name": "Lima",
+    "country": "PE",
+    "lat": -12.05,
+    "lon": -77.04,
+    "timezone": "America/Lima",
+    "headline": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
+    "headlineUrl": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
+    "seendate": "2026-11-27T15:18:58.000Z",
+    "articleCount": 2,
+    "categories": [
+      "climate-watch"
+    ],
+    "articles": [
+      {
+        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
+        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
+        "seendate": "2026-11-27T15:18:58.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
+        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
+        "seendate": "2026-11-27T15:18:58.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
     "id": "Hong Kong",
     "name": "Hong Kong",
     "country": "HK",
@@ -521,43 +521,6 @@
         "title": "London Banning Noise and Capping Fares for Its Pedicabs",
         "url": "https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html",
         "seendate": "2026-11-26T05:01:11.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Cairo",
-    "name": "Cairo",
-    "country": "EG",
-    "lat": 30.05,
-    "lon": 31.24,
-    "timezone": "Africa/Cairo",
-    "headline": "Road Fire Near Cairo Kills Dozens After Petroleum-Laden Truck Crashes",
-    "headlineUrl": "https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html",
-    "seendate": "2026-11-25T21:37:07.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Road Fire Near Cairo Kills Dozens After Petroleum-Laden Truck Crashes",
-        "url": "https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html",
-        "seendate": "2026-11-25T21:37:07.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Road Fire Near Cairo Kills Dozens After Petroleum-Laden Truck Crashes",
-        "url": "https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html",
-        "seendate": "2026-11-25T21:37:07.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
