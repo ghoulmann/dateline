@@ -97,103 +97,6 @@
     ]
   },
   {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-    "headlineUrl": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-    "seendate": "2026-11-28T17:58:43.000Z",
-    "articleCount": 8,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-        "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-        "seendate": "2026-11-28T17:58:43.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-        "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-        "seendate": "2026-11-28T17:58:43.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-28T10:34:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-28T10:34:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-28T10:34:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-28T10:34:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-28T10:34:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-11-28T10:34:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
     "id": "Los Angeles",
     "name": "Los Angeles",
     "country": "US",
@@ -271,24 +174,24 @@
     ]
   },
   {
-    "id": "Jerusalem",
-    "name": "Jerusalem",
-    "country": "IL",
-    "lat": 31.77,
-    "lon": 35.23,
-    "timezone": "Asia/Jerusalem",
-    "headline": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-    "seendate": "2026-11-29T17:10:25.000Z",
-    "articleCount": 2,
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+    "seendate": "2026-11-30T00:02:34.000Z",
+    "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-        "seendate": "2026-11-29T17:10:25.000Z",
+        "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+        "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+        "seendate": "2026-11-30T00:02:34.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -296,51 +199,34 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-        "seendate": "2026-11-29T17:10:25.000Z",
+        "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+        "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+        "seendate": "2026-11-30T00:02:34.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Madrid",
-    "name": "Madrid",
-    "country": "ES",
-    "lat": 40.42,
-    "lon": -3.7,
-    "timezone": "Europe/Madrid",
-    "headline": "What voters in Madrid say they want from Spain’s election",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-    "seendate": "2026-11-29T16:51:23.000Z",
-    "articleCount": 2,
-    "categories": [
-      "democracy-crisis"
-    ],
-    "articles": [
-      {
-        "title": "What voters in Madrid say they want from Spain’s election",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-        "seendate": "2026-11-29T16:51:23.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "armed-conflict"
       },
       {
-        "title": "What voters in Madrid say they want from Spain’s election",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-        "seendate": "2026-11-29T16:51:23.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+        "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+        "seendate": "2026-11-28T17:58:43.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
-          "democracy-crisis"
+          "armed-conflict"
         ],
-        "source_category": "humanitarian"
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+        "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+        "seendate": "2026-11-28T17:58:43.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -353,7 +239,7 @@
     "timezone": "Asia/Shanghai",
     "headline": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
     "headlineUrl": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-    "seendate": "2026-11-28T15:39:19.000Z",
+    "seendate": "2026-11-28T15:39:20.000Z",
     "articleCount": 2,
     "categories": [
       "democracy-crisis"
@@ -362,7 +248,7 @@
       {
         "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
         "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-        "seendate": "2026-11-28T15:39:19.000Z",
+        "seendate": "2026-11-28T15:39:20.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "democracy-crisis"
@@ -372,10 +258,47 @@
       {
         "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
         "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-        "seendate": "2026-11-28T15:39:19.000Z",
+        "seendate": "2026-11-28T15:39:20.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "democracy-crisis"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Santiago",
+    "name": "Santiago",
+    "country": "CL",
+    "lat": -33.45,
+    "lon": -70.67,
+    "timezone": "America/Santiago",
+    "headline": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
+    "headlineUrl": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+    "seendate": "2026-11-29T22:57:23.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
+        "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+        "seendate": "2026-11-29T22:57:23.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
+        "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+        "seendate": "2026-11-29T22:57:23.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
         ],
         "source_category": "democracy-crisis"
       }
@@ -450,80 +373,6 @@
         "source_domain": "nytimes.com",
         "categories": [
           "climate-watch"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Hong Kong",
-    "name": "Hong Kong",
-    "country": "HK",
-    "lat": 22.3,
-    "lon": 114.18,
-    "timezone": "Asia/Hong_Kong",
-    "headline": "Hong Kong Grieves Fire Victims Under Watchful Eye of Authorities",
-    "headlineUrl": "https://www.nytimes.com/2026/11/26/world/asia/hong-kong-fire-wang-fuk-court-anniversary.html",
-    "seendate": "2026-11-26T09:06:04.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Hong Kong Grieves Fire Victims Under Watchful Eye of Authorities",
-        "url": "https://www.nytimes.com/2026/11/26/world/asia/hong-kong-fire-wang-fuk-court-anniversary.html",
-        "seendate": "2026-11-26T09:06:04.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Hong Kong Grieves Fire Victims Under Watchful Eye of Authorities",
-        "url": "https://www.nytimes.com/2026/11/26/world/asia/hong-kong-fire-wang-fuk-court-anniversary.html",
-        "seendate": "2026-11-26T09:06:04.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "London",
-    "name": "London",
-    "country": "GB",
-    "lat": 51.51,
-    "lon": -0.13,
-    "timezone": "Europe/London",
-    "headline": "London Banning Noise and Capping Fares for Its Pedicabs",
-    "headlineUrl": "https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html",
-    "seendate": "2026-11-26T05:01:11.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "London Banning Noise and Capping Fares for Its Pedicabs",
-        "url": "https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html",
-        "seendate": "2026-11-26T05:01:11.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "London Banning Noise and Capping Fares for Its Pedicabs",
-        "url": "https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html",
-        "seendate": "2026-11-26T05:01:11.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
         ],
         "source_category": "democracy-crisis"
       }
