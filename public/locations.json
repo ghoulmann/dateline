@@ -1,342 +1,25 @@
 [
   {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-    "seendate": "2026-12-03T17:34:19.000Z",
-    "articleCount": 24,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-        "seendate": "2026-12-03T17:34:19.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-        "seendate": "2026-12-03T17:34:19.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T16:49:43.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T16:49:43.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T16:49:43.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T16:49:43.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T16:49:43.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T16:49:43.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Four killed in Russian attack on Kyiv shopping centre",
-        "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
-        "seendate": "2026-12-03T13:15:18.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Four killed in Russian attack on Kyiv shopping centre",
-        "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
-        "seendate": "2026-12-03T13:15:18.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "The Aftermath of a Strike in Central Kyiv",
-        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-        "seendate": "2026-12-03T10:31:51.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "The Aftermath of a Strike in Central Kyiv",
-        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-        "seendate": "2026-12-03T10:31:51.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-        "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T05:11:47.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-        "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T05:11:47.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-        "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T05:11:47.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-        "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T05:11:47.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-        "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T05:11:47.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-        "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T05:11:47.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-        "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T01:54:24.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-        "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T01:54:24.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-        "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T01:54:24.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-        "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T01:54:24.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-        "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T01:54:24.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-        "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T01:54:24.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
     "id": "Gaza",
     "name": "Gaza",
     "country": "PS",
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Five hundred international troops to deploy to Gaza ‘within two months’",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-    "seendate": "2026-12-03T17:25:16.000Z",
-    "articleCount": 14,
+    "headline": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+    "seendate": "2026-12-04T09:09:16.000Z",
+    "articleCount": 10,
     "categories": [
+      "humanitarian",
       "armed-conflict",
-      "natural-disaster",
-      "humanitarian"
+      "natural-disaster"
     ],
     "articles": [
       {
-        "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
-        "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-        "seendate": "2026-12-03T17:25:16.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
-        "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-        "seendate": "2026-12-03T17:25:16.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
-        "seendate": "2026-12-03T17:02:45.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
-        "seendate": "2026-12-03T17:02:45.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
-        "seendate": "2026-12-03T16:18:50.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
-        "seendate": "2026-12-03T16:18:50.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
-        "seendate": "2026-12-03T14:56:18.000Z",
+        "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+        "seendate": "2026-12-04T09:09:16.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "humanitarian"
@@ -344,9 +27,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
-        "seendate": "2026-12-03T14:56:18.000Z",
+        "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+        "seendate": "2026-12-04T09:09:16.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "humanitarian"
@@ -354,31 +37,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
-        "seendate": "2026-12-03T13:52:13.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "humanitarian",
-          "natural-disaster"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
-        "seendate": "2026-12-03T13:52:13.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "humanitarian",
-          "natural-disaster"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
-        "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-        "seendate": "2026-12-03T12:47:07.000Z",
+        "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
+        "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+        "seendate": "2026-12-04T06:14:51.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -386,9 +47,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
-        "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-        "seendate": "2026-12-03T12:47:07.000Z",
+        "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
+        "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+        "seendate": "2026-12-04T06:14:51.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -396,160 +57,475 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Mother grieves drowned child amid flooding in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-03T12:08:55.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T14:52:17.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "natural-disaster"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Mother grieves drowned child amid flooding in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-03T12:08:55.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T14:52:17.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "natural-disaster"
         ],
         "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Cape Town",
-    "name": "Cape Town",
-    "country": "ZA",
-    "lat": -33.92,
-    "lon": 18.42,
-    "timezone": "Africa/Johannesburg",
-    "headline": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-02T14:53:53.000Z",
-    "articleCount": 6,
-    "categories": [
-      "democracy-crisis"
-    ],
-    "articles": [
-      {
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T14:53:53.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "armed-conflict"
       },
       {
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T14:53:53.000Z",
+        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T14:52:17.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T14:53:53.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "democracy-crisis"
+          "natural-disaster"
         ],
         "source_category": "natural-disaster"
       },
       {
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T14:53:53.000Z",
+        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T14:52:17.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
-          "democracy-crisis"
+          "natural-disaster"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T14:53:53.000Z",
+        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T14:52:17.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
-          "democracy-crisis"
+          "natural-disaster"
         ],
         "source_category": "democracy-crisis"
       },
       {
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-02T14:53:53.000Z",
+        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T14:52:17.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
-          "democracy-crisis"
+          "natural-disaster"
         ],
         "source_category": "climate-watch"
       }
     ]
   },
   {
-    "id": "Manila",
-    "name": "Manila",
-    "country": "PH",
-    "lat": 14.6,
-    "lon": 120.98,
-    "timezone": "Asia/Manila",
-    "headline": "Manila fire injures five people, displaces hundreds of families",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
-    "seendate": "2026-12-03T17:08:35.000Z",
-    "articleCount": 2,
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-03T22:21:29.000Z",
+    "articleCount": 10,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Manila fire injures five people, displaces hundreds of families",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
-        "seendate": "2026-12-03T17:08:35.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T22:21:29.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Manila fire injures five people, displaces hundreds of families",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
-        "seendate": "2026-12-03T17:08:35.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T22:21:29.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
+      },
+      {
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T22:21:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T22:21:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T22:21:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-03T22:21:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "seendate": "2026-12-03T17:34:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "seendate": "2026-12-03T17:34:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "The Aftermath of a Strike in Central Kyiv",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+        "seendate": "2026-12-03T10:31:51.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "The Aftermath of a Strike in Central Kyiv",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+        "seendate": "2026-12-03T10:31:51.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   },
   {
-    "id": "Riyadh",
-    "name": "Riyadh",
-    "country": "SA",
-    "lat": 24.69,
-    "lon": 46.72,
-    "timezone": "Asia/Riyadh",
-    "headline": "Four injured in Riyadh after Houthi missile intercepted",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
-    "seendate": "2026-12-03T15:03:59.000Z",
+    "id": "Hong Kong",
+    "name": "Hong Kong",
+    "country": "HK",
+    "lat": 22.3,
+    "lon": 114.18,
+    "timezone": "Asia/Hong_Kong",
+    "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+    "seendate": "2026-12-04T08:20:17.000Z",
+    "articleCount": 8,
+    "categories": [
+      "democracy-crisis",
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+        "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+        "seendate": "2026-12-04T08:20:17.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+        "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+        "seendate": "2026-12-04T08:20:17.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Lima",
+    "name": "Lima",
+    "country": "PE",
+    "lat": -12.05,
+    "lon": -77.04,
+    "timezone": "America/Lima",
+    "headline": "Carney abandons 2030 climate target as his major projects bill advances",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-04T01:41:18.000Z",
+    "articleCount": 8,
+    "categories": [
+      "climate-watch"
+    ],
+    "articles": [
+      {
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T01:41:18.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T01:41:18.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T01:41:18.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T01:41:18.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T01:41:18.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T01:41:18.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Democrats Put Climate Policy in Stealth Mode",
+        "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
+        "seendate": "2026-12-01T18:52:14.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Democrats Put Climate Policy in Stealth Mode",
+        "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
+        "seendate": "2026-12-01T18:52:14.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "New York City to ban fast e-bikes after fatal crashes",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-04T00:19:25.000Z",
+    "articleCount": 6,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "New York City to ban fast e-bikes after fatal crashes",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T00:19:25.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "New York City to ban fast e-bikes after fatal crashes",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T00:19:25.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "New York City to ban fast e-bikes after fatal crashes",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T00:19:25.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "New York City to ban fast e-bikes after fatal crashes",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T00:19:25.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "New York City to ban fast e-bikes after fatal crashes",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T00:19:25.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "New York City to ban fast e-bikes after fatal crashes",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T00:19:25.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Moscow",
+    "name": "Moscow",
+    "country": "RU",
+    "lat": 55.75,
+    "lon": 37.62,
+    "timezone": "Europe/Moscow",
+    "headline": "Moscow warns of reciprocal action unless US frees Russian reporter",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+    "seendate": "2026-12-04T03:27:17.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Four injured in Riyadh after Houthi missile intercepted",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
-        "seendate": "2026-12-03T15:03:59.000Z",
+        "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
+        "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+        "seendate": "2026-12-04T03:27:17.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -557,9 +533,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Four injured in Riyadh after Houthi missile intercepted",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
-        "seendate": "2026-12-03T15:03:59.000Z",
+        "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
+        "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+        "seendate": "2026-12-04T03:27:17.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -614,7 +590,7 @@
     "timezone": "Asia/Tokyo",
     "headline": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
     "headlineUrl": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-    "seendate": "2026-12-03T17:55:38.000Z",
+    "seendate": "2026-12-03T17:55:39.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
@@ -623,7 +599,7 @@
       {
         "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
         "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-        "seendate": "2026-12-03T17:55:38.000Z",
+        "seendate": "2026-12-03T17:55:39.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -633,7 +609,7 @@
       {
         "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
         "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-        "seendate": "2026-12-03T17:55:38.000Z",
+        "seendate": "2026-12-03T17:55:39.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -711,43 +687,6 @@
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "Democrats Put Climate Policy in Stealth Mode",
-    "headlineUrl": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
-    "seendate": "2026-12-01T18:52:14.000Z",
-    "articleCount": 2,
-    "categories": [
-      "climate-watch"
-    ],
-    "articles": [
-      {
-        "title": "Democrats Put Climate Policy in Stealth Mode",
-        "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
-        "seendate": "2026-12-01T18:52:14.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Democrats Put Climate Policy in Stealth Mode",
-        "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
-        "seendate": "2026-12-01T18:52:14.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
         ],
         "source_category": "democracy-crisis"
       }
