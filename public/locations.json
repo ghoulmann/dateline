@@ -1,124 +1,5 @@
 [
   {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-    "seendate": "2026-12-04T09:09:16.000Z",
-    "articleCount": 10,
-    "categories": [
-      "humanitarian",
-      "armed-conflict",
-      "natural-disaster"
-    ],
-    "articles": [
-      {
-        "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-        "seendate": "2026-12-04T09:09:16.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "humanitarian"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-        "seendate": "2026-12-04T09:09:16.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "humanitarian"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
-        "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-        "seendate": "2026-12-04T06:14:51.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
-        "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-        "seendate": "2026-12-04T06:14:51.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T14:52:17.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T14:52:17.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T14:52:17.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T14:52:17.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T14:52:17.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T14:52:17.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
     "id": "Kyiv",
     "name": "Kyiv",
     "country": "UA",
@@ -236,104 +117,6 @@
     ]
   },
   {
-    "id": "Hong Kong",
-    "name": "Hong Kong",
-    "country": "HK",
-    "lat": 22.3,
-    "lon": 114.18,
-    "timezone": "Asia/Hong_Kong",
-    "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-    "seendate": "2026-12-04T08:20:17.000Z",
-    "articleCount": 8,
-    "categories": [
-      "democracy-crisis",
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-        "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-        "seendate": "2026-12-04T08:20:17.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-        "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-        "seendate": "2026-12-04T08:20:17.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
     "id": "Lima",
     "name": "Lima",
     "country": "PE",
@@ -431,6 +214,171 @@
     ]
   },
   {
+    "id": "Havana",
+    "name": "Havana",
+    "country": "CU",
+    "lat": 23.13,
+    "lon": -82.38,
+    "timezone": "America/Havana",
+    "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+    "headlineUrl": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+    "seendate": "2026-12-04T19:17:46.000Z",
+    "articleCount": 7,
+    "categories": [
+      "democracy-crisis",
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+        "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+        "seendate": "2026-12-04T19:17:46.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+        "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+        "seendate": "2026-12-04T19:17:46.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+        "seendate": "2026-12-04T17:45:22.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+        "seendate": "2026-12-04T17:45:22.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+        "seendate": "2026-12-04T17:45:22.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "culture-wars"
+      },
+      {
+        "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+        "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+        "seendate": "2026-12-04T17:14:47.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+        "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+        "seendate": "2026-12-04T17:14:47.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Hong Kong",
+    "name": "Hong Kong",
+    "country": "HK",
+    "lat": 22.3,
+    "lon": 114.18,
+    "timezone": "Asia/Hong_Kong",
+    "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-04T04:38:48.000Z",
+    "articleCount": 6,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-04T04:38:48.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
     "id": "New York",
     "name": "New York",
     "country": "US",
@@ -508,24 +456,24 @@
     ]
   },
   {
-    "id": "Moscow",
-    "name": "Moscow",
-    "country": "RU",
-    "lat": 55.75,
-    "lon": 37.62,
-    "timezone": "Europe/Moscow",
-    "headline": "Moscow warns of reciprocal action unless US frees Russian reporter",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-    "seendate": "2026-12-04T03:27:17.000Z",
-    "articleCount": 2,
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Jerusalem Daily: Newborn dies of cold in Gaza",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+    "seendate": "2026-12-04T18:12:02.000Z",
+    "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
-        "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-        "seendate": "2026-12-04T03:27:17.000Z",
+        "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-04T18:12:02.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -533,9 +481,29 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
-        "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-        "seendate": "2026-12-04T03:27:17.000Z",
+        "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-04T18:12:02.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
+        "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+        "seendate": "2026-12-04T14:06:02.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
+        "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+        "seendate": "2026-12-04T14:06:02.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -545,24 +513,45 @@
     ]
   },
   {
-    "id": "Seoul",
-    "name": "Seoul",
-    "country": "KR",
-    "lat": 37.57,
-    "lon": 126.98,
-    "timezone": "Asia/Seoul",
-    "headline": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-    "headlineUrl": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-    "seendate": "2026-12-03T15:18:17.000Z",
-    "articleCount": 2,
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Beirut protests intensify as Hezbollah weapons case referred to court",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+    "seendate": "2026-12-04T16:59:17.000Z",
+    "articleCount": 4,
     "categories": [
+      "democracy-crisis",
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-        "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-        "seendate": "2026-12-03T15:18:17.000Z",
+        "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+        "seendate": "2026-12-04T16:59:17.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+        "seendate": "2026-12-04T16:59:17.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+        "seendate": "2026-12-02T18:23:29.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -570,14 +559,61 @@
         "source_category": "political-repression"
       },
       {
-        "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-        "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-        "seendate": "2026-12-03T15:18:17.000Z",
+        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+        "seendate": "2026-12-02T18:23:29.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Moscow",
+    "name": "Moscow",
+    "country": "RU",
+    "lat": 55.75,
+    "lon": 37.62,
+    "timezone": "Europe/Moscow",
+    "headline": "Moscow demands the release of a Russian TV journalist in ICE custody",
+    "headlineUrl": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+    "seendate": "2026-12-04T16:21:45.000Z",
+    "articleCount": 3,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+        "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+        "seendate": "2026-12-04T16:21:45.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+        "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+        "seendate": "2026-12-04T16:21:45.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+        "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+        "seendate": "2026-12-04T16:21:45.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
       }
     ]
   },
@@ -619,24 +655,24 @@
     ]
   },
   {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-    "seendate": "2026-12-02T18:23:29.000Z",
+    "id": "Seoul",
+    "name": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lon": 126.98,
+    "timezone": "Asia/Seoul",
+    "headline": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+    "headlineUrl": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+    "seendate": "2026-12-03T15:18:17.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
+        "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+        "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+        "seendate": "2026-12-03T15:18:17.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -644,9 +680,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
+        "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+        "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+        "seendate": "2026-12-03T15:18:17.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
