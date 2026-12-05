@@ -1,170 +1,5 @@
 [
   {
-    "id": "Havana",
-    "name": "Havana",
-    "country": "CU",
-    "lat": 23.13,
-    "lon": -82.38,
-    "timezone": "America/Havana",
-    "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-    "headlineUrl": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-    "seendate": "2026-12-05T00:49:20.000Z",
-    "articleCount": 7,
-    "categories": [
-      "armed-conflict",
-      "democracy-crisis"
-    ],
-    "articles": [
-      {
-        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-        "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-        "seendate": "2026-12-05T00:49:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-        "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-        "seendate": "2026-12-05T00:49:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
-        "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
-        "seendate": "2026-12-04T21:31:42.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
-        "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
-        "seendate": "2026-12-04T21:31:42.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-        "seendate": "2026-12-04T17:45:22.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-        "seendate": "2026-12-04T17:45:22.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-        "seendate": "2026-12-04T17:45:22.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-    "seendate": "2026-12-05T05:28:55.000Z",
-    "articleCount": 6,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-        "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-        "seendate": "2026-12-05T05:28:55.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-        "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-        "seendate": "2026-12-05T05:28:55.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-        "seendate": "2026-12-03T17:34:19.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-        "seendate": "2026-12-03T17:34:19.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "The Aftermath of a Strike in Central Kyiv",
-        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-        "seendate": "2026-12-03T10:31:51.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "The Aftermath of a Strike in Central Kyiv",
-        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-        "seendate": "2026-12-03T10:31:51.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
     "id": "Washington",
     "name": "Washington",
     "country": "US",
@@ -242,25 +77,24 @@
     ]
   },
   {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-    "seendate": "2026-12-05T01:21:19.000Z",
+    "id": "Doha",
+    "name": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lon": 51.53,
+    "timezone": "Asia/Qatar",
+    "headline": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+    "seendate": "2026-12-05T15:33:49.000Z",
     "articleCount": 4,
     "categories": [
-      "armed-conflict",
-      "natural-disaster"
+      "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-05T01:21:19.000Z",
+        "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+        "seendate": "2026-12-05T15:33:49.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -268,9 +102,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-05T01:21:19.000Z",
+        "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+        "seendate": "2026-12-05T15:33:49.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -278,9 +112,46 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-04T21:30:18.000Z",
+        "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+        "seendate": "2026-12-05T12:44:30.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+        "seendate": "2026-12-05T12:44:30.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+    "seendate": "2026-12-05T14:15:20.000Z",
+    "articleCount": 4,
+    "categories": [
+      "natural-disaster"
+    ],
+    "articles": [
+      {
+        "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-05T14:15:20.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "natural-disaster"
@@ -288,9 +159,29 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-04T21:30:18.000Z",
+        "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-05T14:15:20.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Gaza families face winter storms in fragile, flooded tents",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+        "seendate": "2026-12-05T10:54:13.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Gaza families face winter storms in fragile, flooded tents",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+        "seendate": "2026-12-05T10:54:13.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "natural-disaster"
@@ -300,24 +191,81 @@
     ]
   },
   {
-    "id": "Moscow",
-    "name": "Moscow",
-    "country": "RU",
-    "lat": 55.75,
-    "lon": 37.62,
-    "timezone": "Europe/Moscow",
-    "headline": "Moscow demands the release of a Russian TV journalist in ICE custody",
-    "headlineUrl": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-    "seendate": "2026-12-04T16:21:45.000Z",
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+    "seendate": "2026-12-03T17:34:19.000Z",
+    "articleCount": 4,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "seendate": "2026-12-03T17:34:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "seendate": "2026-12-03T17:34:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "The Aftermath of a Strike in Central Kyiv",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+        "seendate": "2026-12-03T10:31:51.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "The Aftermath of a Strike in Central Kyiv",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+        "seendate": "2026-12-03T10:31:51.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Atlanta",
+    "name": "Atlanta",
+    "country": "US",
+    "lat": 33.75,
+    "lon": -84.39,
+    "timezone": "America/New_York",
+    "headline": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
+    "headlineUrl": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+    "seendate": "2026-12-05T14:22:41.000Z",
     "articleCount": 3,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-        "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-        "seendate": "2026-12-04T16:21:45.000Z",
+        "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+        "seendate": "2026-12-05T14:22:41.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -325,9 +273,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-        "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-        "seendate": "2026-12-04T16:21:45.000Z",
+        "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+        "seendate": "2026-12-05T14:22:41.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -335,9 +283,9 @@
         "source_category": "climate-watch"
       },
       {
-        "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-        "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-        "seendate": "2026-12-04T16:21:45.000Z",
+        "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+        "seendate": "2026-12-05T14:22:41.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -347,24 +295,24 @@
     ]
   },
   {
-    "id": "Tunis",
-    "name": "Tunis",
-    "country": "TN",
-    "lat": 36.82,
-    "lon": 10.17,
-    "timezone": "Africa/Tunis",
-    "headline": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-    "seendate": "2026-12-04T23:02:12.000Z",
+    "id": "Sanaa",
+    "name": "Sanaa",
+    "country": "YE",
+    "lat": 15.36,
+    "lon": 48.22,
+    "timezone": "Asia/Aden",
+    "headline": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+    "seendate": "2026-12-05T12:31:31.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-        "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-        "seendate": "2026-12-04T23:02:12.000Z",
+        "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+        "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+        "seendate": "2026-12-05T12:31:31.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -372,14 +320,51 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-        "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-        "seendate": "2026-12-04T23:02:12.000Z",
+        "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+        "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+        "seendate": "2026-12-05T12:31:31.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Havana",
+    "name": "Havana",
+    "country": "CU",
+    "lat": 23.13,
+    "lon": -82.38,
+    "timezone": "America/Havana",
+    "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+    "headlineUrl": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+    "seendate": "2026-12-05T00:49:20.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+        "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+        "seendate": "2026-12-05T00:49:20.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+        "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+        "seendate": "2026-12-05T00:49:20.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   },
