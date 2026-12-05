@@ -1,238 +1,24 @@
 [
   {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-03T22:21:29.000Z",
-    "articleCount": 10,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T22:21:29.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T22:21:29.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T22:21:29.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T22:21:29.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T22:21:29.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-03T22:21:29.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-        "seendate": "2026-12-03T17:34:19.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-        "seendate": "2026-12-03T17:34:19.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "The Aftermath of a Strike in Central Kyiv",
-        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-        "seendate": "2026-12-03T10:31:51.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "The Aftermath of a Strike in Central Kyiv",
-        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-        "seendate": "2026-12-03T10:31:51.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "Carney abandons 2030 climate target as his major projects bill advances",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-04T01:41:18.000Z",
-    "articleCount": 8,
-    "categories": [
-      "climate-watch"
-    ],
-    "articles": [
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T01:41:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T01:41:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T01:41:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T01:41:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T01:41:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T01:41:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Democrats Put Climate Policy in Stealth Mode",
-        "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
-        "seendate": "2026-12-01T18:52:14.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Democrats Put Climate Policy in Stealth Mode",
-        "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
-        "seendate": "2026-12-01T18:52:14.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
     "id": "Havana",
     "name": "Havana",
     "country": "CU",
     "lat": 23.13,
     "lon": -82.38,
     "timezone": "America/Havana",
-    "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+    "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
     "headlineUrl": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-    "seendate": "2026-12-04T19:17:46.000Z",
+    "seendate": "2026-12-05T00:49:20.000Z",
     "articleCount": 7,
     "categories": [
-      "democracy-crisis",
-      "armed-conflict"
+      "armed-conflict",
+      "democracy-crisis"
     ],
     "articles": [
       {
-        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
         "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-        "seendate": "2026-12-04T19:17:46.000Z",
+        "seendate": "2026-12-05T00:49:20.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -240,14 +26,34 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
         "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-        "seendate": "2026-12-04T19:17:46.000Z",
+        "seendate": "2026-12-05T00:49:20.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+        "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+        "seendate": "2026-12-04T21:31:42.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+        "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+        "seendate": "2026-12-04T21:31:42.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       },
       {
         "title": "Planes drop leaflets over Havana calling for free Cuban elections",
@@ -278,125 +84,105 @@
           "democracy-crisis"
         ],
         "source_category": "culture-wars"
-      },
-      {
-        "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-        "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-        "seendate": "2026-12-04T17:14:47.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-        "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-        "seendate": "2026-12-04T17:14:47.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "humanitarian"
       }
     ]
   },
   {
-    "id": "Hong Kong",
-    "name": "Hong Kong",
-    "country": "HK",
-    "lat": 22.3,
-    "lon": 114.18,
-    "timezone": "Asia/Hong_Kong",
-    "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-04T04:38:48.000Z",
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+    "seendate": "2026-12-05T05:28:55.000Z",
     "articleCount": 6,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+        "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+        "seendate": "2026-12-05T05:28:55.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+        "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+        "seendate": "2026-12-05T05:28:55.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
       },
       {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "seendate": "2026-12-03T17:34:19.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "seendate": "2026-12-03T17:34:19.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T04:38:48.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "The Aftermath of a Strike in Central Kyiv",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+        "seendate": "2026-12-03T10:31:51.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "climate-watch"
+        "source_category": "political-repression"
+      },
+      {
+        "title": "The Aftermath of a Strike in Central Kyiv",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+        "seendate": "2026-12-03T10:31:51.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   },
   {
-    "id": "New York",
-    "name": "New York",
+    "id": "Washington",
+    "name": "Washington",
     "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
+    "lat": 38.91,
+    "lon": -77.04,
     "timezone": "America/New_York",
-    "headline": "New York City to ban fast e-bikes after fatal crashes",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-04T00:19:25.000Z",
+    "headline": "The biggest revelations of Jensen Huang's week in Washington",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-05T02:08:26.000Z",
     "articleCount": 6,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "New York City to ban fast e-bikes after fatal crashes",
-        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T00:19:25.000Z",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-05T02:08:26.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -404,9 +190,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "New York City to ban fast e-bikes after fatal crashes",
-        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T00:19:25.000Z",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-05T02:08:26.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -414,9 +200,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "New York City to ban fast e-bikes after fatal crashes",
-        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T00:19:25.000Z",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-05T02:08:26.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -424,9 +210,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "New York City to ban fast e-bikes after fatal crashes",
-        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T00:19:25.000Z",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-05T02:08:26.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -434,9 +220,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "New York City to ban fast e-bikes after fatal crashes",
-        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T00:19:25.000Z",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-05T02:08:26.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -444,9 +230,9 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "New York City to ban fast e-bikes after fatal crashes",
-        "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-04T00:19:25.000Z",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-05T02:08:26.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -462,18 +248,19 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Jerusalem Daily: Newborn dies of cold in Gaza",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
-    "seendate": "2026-12-04T18:12:02.000Z",
+    "headline": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+    "seendate": "2026-12-05T01:21:19.000Z",
     "articleCount": 4,
     "categories": [
-      "armed-conflict"
+      "armed-conflict",
+      "natural-disaster"
     ],
     "articles": [
       {
-        "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-04T18:12:02.000Z",
+        "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-05T01:21:19.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -481,9 +268,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-04T18:12:02.000Z",
+        "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-05T01:21:19.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -491,82 +278,24 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
-        "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
-        "seendate": "2026-12-04T14:06:02.000Z",
+        "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-04T21:30:18.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
-          "armed-conflict"
+          "natural-disaster"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
-        "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
-        "seendate": "2026-12-04T14:06:02.000Z",
+        "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-04T21:30:18.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
-          "armed-conflict"
+          "natural-disaster"
         ],
         "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Beirut protests intensify as Hezbollah weapons case referred to court",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
-    "seendate": "2026-12-04T16:59:17.000Z",
-    "articleCount": 4,
-    "categories": [
-      "democracy-crisis",
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
-        "seendate": "2026-12-04T16:59:17.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
-        "seendate": "2026-12-04T16:59:17.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -614,6 +343,43 @@
           "armed-conflict"
         ],
         "source_category": "culture-wars"
+      }
+    ]
+  },
+  {
+    "id": "Tunis",
+    "name": "Tunis",
+    "country": "TN",
+    "lat": 36.82,
+    "lon": 10.17,
+    "timezone": "Africa/Tunis",
+    "headline": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+    "seendate": "2026-12-04T23:02:12.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+        "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+        "seendate": "2026-12-04T23:02:12.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+        "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+        "seendate": "2026-12-04T23:02:12.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
@@ -692,6 +458,43 @@
     ]
   },
   {
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+    "seendate": "2026-12-02T18:23:29.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+        "seendate": "2026-12-02T18:23:29.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+        "seendate": "2026-12-02T18:23:29.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
     "id": "Victoria",
     "name": "Victoria",
     "country": "SC",
@@ -720,43 +523,6 @@
         "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
         "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
         "seendate": "2026-12-02T06:19:42.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Beijing",
-    "name": "Beijing",
-    "country": "CN",
-    "lat": 39.9,
-    "lon": 116.41,
-    "timezone": "Asia/Shanghai",
-    "headline": "What Did North Korea’s Kim Jong-un Get in Beijing?",
-    "headlineUrl": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
-    "seendate": "2026-12-01T15:06:26.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
-        "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
-        "seendate": "2026-12-01T15:06:26.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
-        "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
-        "seendate": "2026-12-01T15:06:26.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
