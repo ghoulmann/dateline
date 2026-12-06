@@ -1,192 +1,58 @@
 [
   {
-    "id": "Washington",
-    "name": "Washington",
-    "country": "US",
-    "lat": 38.91,
-    "lon": -77.04,
-    "timezone": "America/New_York",
-    "headline": "The biggest revelations of Jensen Huang's week in Washington",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-05T02:08:26.000Z",
-    "articleCount": 6,
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+    "headlineUrl": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+    "seendate": "2026-12-06T00:00:00.000Z",
+    "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-05T02:08:26.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+        "seendate": "2026-12-06T00:00:00.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-05T02:08:26.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+        "seendate": "2026-12-06T00:00:00.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
       },
       {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-05T02:08:26.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-05T02:08:26.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+        "seendate": "2026-12-02T18:23:29.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-05T02:08:26.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+        "seendate": "2026-12-02T18:23:29.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
-      },
-      {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-05T02:08:26.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Doha",
-    "name": "Doha",
-    "country": "QA",
-    "lat": 25.29,
-    "lon": 51.53,
-    "timezone": "Asia/Qatar",
-    "headline": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-    "seendate": "2026-12-05T15:33:49.000Z",
-    "articleCount": 4,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-        "seendate": "2026-12-05T15:33:49.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-        "seendate": "2026-12-05T15:33:49.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-        "seendate": "2026-12-05T12:44:30.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-        "seendate": "2026-12-05T12:44:30.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-    "seendate": "2026-12-05T14:15:20.000Z",
-    "articleCount": 4,
-    "categories": [
-      "natural-disaster"
-    ],
-    "articles": [
-      {
-        "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-05T14:15:20.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-05T14:15:20.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Gaza families face winter storms in fragile, flooded tents",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-        "seendate": "2026-12-05T10:54:13.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Gaza families face winter storms in fragile, flooded tents",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-        "seendate": "2026-12-05T10:54:13.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "humanitarian"
       }
     ]
   },
@@ -295,24 +161,24 @@
     ]
   },
   {
-    "id": "Sanaa",
-    "name": "Sanaa",
-    "country": "YE",
-    "lat": 15.36,
-    "lon": 48.22,
-    "timezone": "Asia/Aden",
-    "headline": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-    "seendate": "2026-12-05T12:31:31.000Z",
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "New Yorkers march to honour Chinese chef killed in subway attack",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+    "seendate": "2026-12-06T01:04:55.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-        "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-        "seendate": "2026-12-05T12:31:31.000Z",
+        "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+        "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+        "seendate": "2026-12-06T01:04:55.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -320,9 +186,83 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-        "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-        "seendate": "2026-12-05T12:31:31.000Z",
+        "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+        "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+        "seendate": "2026-12-06T01:04:55.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Rome",
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lon": 12.5,
+    "timezone": "Europe/Rome",
+    "headline": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+    "seendate": "2026-12-05T21:44:31.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+        "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+        "seendate": "2026-12-05T21:44:31.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+        "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+        "seendate": "2026-12-05T21:44:31.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Doha",
+    "name": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lon": 51.53,
+    "timezone": "Asia/Qatar",
+    "headline": "Doha Forum 2026: Can global trust be rebuilt?",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+    "seendate": "2026-12-05T19:34:10.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Doha Forum 2026: Can global trust be rebuilt?",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+        "seendate": "2026-12-05T19:34:10.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Doha Forum 2026: Can global trust be rebuilt?",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+        "seendate": "2026-12-05T19:34:10.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -434,43 +374,6 @@
         "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
         "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
         "seendate": "2026-12-03T15:18:17.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-    "seendate": "2026-12-02T18:23:29.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
