@@ -6,14 +6,44 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Hamas military chief killed in overnight Gaza strike",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-06T12:17:02.000Z",
-    "articleCount": 8,
+    "headline": "Israeli strike kills Hamas military chief in Gaza",
+    "headlineUrl": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+    "seendate": "2026-12-06T14:55:35.000Z",
+    "articleCount": 9,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
+      {
+        "title": "Israeli strike kills Hamas military chief in Gaza",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+        "seendate": "2026-12-06T14:55:35.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Israeli strike kills Hamas military chief in Gaza",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+        "seendate": "2026-12-06T14:55:35.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Israeli strike kills Hamas military chief in Gaza",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+        "seendate": "2026-12-06T14:55:35.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
+      },
       {
         "title": "Hamas military chief killed in overnight Gaza strike",
         "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
@@ -73,11 +103,28 @@
           "armed-conflict"
         ],
         "source_category": "climate-watch"
-      },
+      }
+    ]
+  },
+  {
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+    "seendate": "2026-12-06T15:39:18.000Z",
+    "articleCount": 6,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
       {
-        "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-        "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-        "seendate": "2026-12-06T06:17:58.000Z",
+        "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+        "seendate": "2026-12-06T15:39:18.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -85,14 +132,131 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-        "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-        "seendate": "2026-12-06T06:17:58.000Z",
+        "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+        "seendate": "2026-12-06T15:39:18.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
+      },
+      {
+        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "seendate": "2026-12-03T17:34:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+        "seendate": "2026-12-03T17:34:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "The Aftermath of a Strike in Central Kyiv",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+        "seendate": "2026-12-03T10:31:51.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "The Aftermath of a Strike in Central Kyiv",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+        "seendate": "2026-12-03T10:31:51.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-06T16:45:33.000Z",
+    "articleCount": 6,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T16:45:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T16:45:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T16:45:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T16:45:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T16:45:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T16:45:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
       }
     ]
   },
@@ -174,24 +338,24 @@
     ]
   },
   {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-    "seendate": "2026-12-03T17:34:19.000Z",
+    "id": "Riyadh",
+    "name": "Riyadh",
+    "country": "SA",
+    "lat": 24.69,
+    "lon": 46.72,
+    "timezone": "Asia/Riyadh",
+    "headline": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+    "headlineUrl": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+    "seendate": "2026-12-06T20:37:49.000Z",
     "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-        "seendate": "2026-12-03T17:34:19.000Z",
+        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+        "seendate": "2026-12-06T20:37:49.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -199,9 +363,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-        "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-        "seendate": "2026-12-03T17:34:19.000Z",
+        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+        "seendate": "2026-12-06T20:37:49.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -209,46 +373,9 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "The Aftermath of a Strike in Central Kyiv",
-        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-        "seendate": "2026-12-03T10:31:51.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "The Aftermath of a Strike in Central Kyiv",
-        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-        "seendate": "2026-12-03T10:31:51.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "New Yorkers demand justice after Chinese chef dies from subway attack",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-    "seendate": "2026-12-06T11:50:04.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-        "seendate": "2026-12-06T11:50:04.000Z",
+        "title": "Houthi drone strikes iconic Riyadh tower",
+        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+        "seendate": "2026-12-06T20:24:16.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -256,9 +383,46 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-        "seendate": "2026-12-06T11:50:04.000Z",
+        "title": "Houthi drone strikes iconic Riyadh tower",
+        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+        "seendate": "2026-12-06T20:24:16.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Jerusalem",
+    "name": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lon": 35.23,
+    "timezone": "Asia/Jerusalem",
+    "headline": "Jerusalem Daily: Eisenkot poised to announce government",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+    "seendate": "2026-12-06T16:06:46.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Jerusalem Daily: Eisenkot poised to announce government",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+        "seendate": "2026-12-06T16:06:46.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem Daily: Eisenkot poised to announce government",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+        "seendate": "2026-12-06T16:06:46.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -370,43 +534,6 @@
         "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
         "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
         "seendate": "2026-12-03T15:18:17.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-    "seendate": "2026-12-02T18:23:29.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
