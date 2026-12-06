@@ -1,23 +1,83 @@
 [
   {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-    "headlineUrl": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-    "seendate": "2026-12-06T00:00:00.000Z",
-    "articleCount": 4,
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Hamas military chief killed in overnight Gaza strike",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-06T12:17:02.000Z",
+    "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-        "seendate": "2026-12-06T00:00:00.000Z",
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:17:02.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:17:02.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:17:02.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:17:02.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:17:02.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:17:02.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+        "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+        "seendate": "2026-12-06T06:17:58.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -25,34 +85,91 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-        "seendate": "2026-12-06T00:00:00.000Z",
+        "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+        "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+        "seendate": "2026-12-06T06:17:58.000Z",
         "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Chicago",
+    "name": "Chicago",
+    "country": "US",
+    "lat": 41.88,
+    "lon": -87.63,
+    "timezone": "America/Chicago",
+    "headline": "Chicago Med star Marlyne Barrett dies aged 48",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-06T12:09:52.000Z",
+    "articleCount": 6,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Chicago Med star Marlyne Barrett dies aged 48",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:09:52.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Chicago Med star Marlyne Barrett dies aged 48",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:09:52.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
       },
       {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Chicago Med star Marlyne Barrett dies aged 48",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:09:52.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Chicago Med star Marlyne Barrett dies aged 48",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:09:52.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-        "seendate": "2026-12-02T18:23:29.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Chicago Med star Marlyne Barrett dies aged 48",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:09:52.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Chicago Med star Marlyne Barrett dies aged 48",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-06T12:09:52.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
       }
     ]
   },
@@ -114,71 +231,24 @@
     ]
   },
   {
-    "id": "Atlanta",
-    "name": "Atlanta",
-    "country": "US",
-    "lat": 33.75,
-    "lon": -84.39,
-    "timezone": "America/New_York",
-    "headline": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
-    "headlineUrl": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-    "seendate": "2026-12-05T14:22:41.000Z",
-    "articleCount": 3,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
-        "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-        "seendate": "2026-12-05T14:22:41.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
-        "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-        "seendate": "2026-12-05T14:22:41.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
-        "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-        "seendate": "2026-12-05T14:22:41.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
     "id": "New York",
     "name": "New York",
     "country": "US",
     "lat": 40.71,
     "lon": -74.01,
     "timezone": "America/New_York",
-    "headline": "New Yorkers march to honour Chinese chef killed in subway attack",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-    "seendate": "2026-12-06T01:04:55.000Z",
+    "headline": "New Yorkers demand justice after Chinese chef dies from subway attack",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+    "seendate": "2026-12-06T11:50:04.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-        "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-        "seendate": "2026-12-06T01:04:55.000Z",
+        "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+        "seendate": "2026-12-06T11:50:04.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -186,83 +256,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-        "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-        "seendate": "2026-12-06T01:04:55.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Rome",
-    "name": "Rome",
-    "country": "IT",
-    "lat": 41.9,
-    "lon": 12.5,
-    "timezone": "Europe/Rome",
-    "headline": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
-    "seendate": "2026-12-05T21:44:31.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
-        "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
-        "seendate": "2026-12-05T21:44:31.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
-        "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
-        "seendate": "2026-12-05T21:44:31.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Doha",
-    "name": "Doha",
-    "country": "QA",
-    "lat": 25.29,
-    "lon": 51.53,
-    "timezone": "Asia/Qatar",
-    "headline": "Doha Forum 2026: Can global trust be rebuilt?",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
-    "seendate": "2026-12-05T19:34:10.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Doha Forum 2026: Can global trust be rebuilt?",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
-        "seendate": "2026-12-05T19:34:10.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Doha Forum 2026: Can global trust be rebuilt?",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
-        "seendate": "2026-12-05T19:34:10.000Z",
+        "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+        "seendate": "2026-12-06T11:50:04.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -383,24 +379,24 @@
     ]
   },
   {
-    "id": "Victoria",
-    "name": "Victoria",
-    "country": "SC",
-    "lat": -4.62,
-    "lon": 55.45,
-    "timezone": "Indian/Mahe",
-    "headline": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
-    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
-    "seendate": "2026-12-02T06:19:42.000Z",
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+    "headlineUrl": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+    "seendate": "2026-12-02T18:23:29.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
-        "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
-        "seendate": "2026-12-02T06:19:42.000Z",
+        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+        "seendate": "2026-12-02T18:23:29.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -408,9 +404,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
-        "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
-        "seendate": "2026-12-02T06:19:42.000Z",
+        "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+        "seendate": "2026-12-02T18:23:29.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
