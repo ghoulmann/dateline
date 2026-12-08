@@ -6,14 +6,34 @@
     "lat": 40.71,
     "lon": -74.01,
     "timezone": "America/New_York",
-    "headline": "What we know about New York subway killing of chef Liang Jie Cai",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-07T20:04:54.000Z",
-    "articleCount": 6,
+    "headline": "New York subway teens face murder over Chinese immigrant death",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+    "seendate": "2026-12-08T04:08:12.000Z",
+    "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
+      {
+        "title": "New York subway teens face murder over Chinese immigrant death",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+        "seendate": "2026-12-08T04:08:12.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "New York subway teens face murder over Chinese immigrant death",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+        "seendate": "2026-12-08T04:08:12.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
       {
         "title": "What we know about New York subway killing of chef Liang Jie Cai",
         "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
@@ -73,157 +93,6 @@
           "armed-conflict"
         ],
         "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Johannesburg",
-    "name": "Johannesburg",
-    "country": "ZA",
-    "lat": -26.2,
-    "lon": 28.04,
-    "timezone": "Africa/Johannesburg",
-    "headline": "Former South African football star found murdered in Johannesburg",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-07T17:16:57.000Z",
-    "articleCount": 6,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Former South African football star found murdered in Johannesburg",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-07T17:16:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Former South African football star found murdered in Johannesburg",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-07T17:16:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Former South African football star found murdered in Johannesburg",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-07T17:16:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Former South African football star found murdered in Johannesburg",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-07T17:16:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Former South African football star found murdered in Johannesburg",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-07T17:16:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Former South African football star found murdered in Johannesburg",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-07T17:16:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Doha",
-    "name": "Doha",
-    "country": "QA",
-    "lat": 25.29,
-    "lon": 51.53,
-    "timezone": "Asia/Qatar",
-    "headline": "Qatari political analyst hits back at Doha Forum critics",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss",
-    "seendate": "2026-12-07T16:19:02.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Qatari political analyst hits back at Doha Forum critics",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss",
-        "seendate": "2026-12-07T16:19:02.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Qatari political analyst hits back at Doha Forum critics",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss",
-        "seendate": "2026-12-07T16:19:02.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Jerusalem",
-    "name": "Jerusalem",
-    "country": "IL",
-    "lat": 31.77,
-    "lon": 35.23,
-    "timezone": "Asia/Jerusalem",
-    "headline": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
-    "seendate": "2026-12-07T16:12:57.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
-        "seendate": "2026-12-07T16:12:57.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
-        "seendate": "2026-12-07T16:12:57.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
       }
     ]
   },
