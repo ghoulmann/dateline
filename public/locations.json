@@ -1,43 +1,190 @@
 [
   {
-    "id": "Beijing",
-    "name": "Beijing",
-    "country": "CN",
-    "lat": 39.9,
-    "lon": 116.41,
-    "timezone": "Asia/Shanghai",
-    "headline": "Beijing residents react to NYC subway killing of Chinese immigrant",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-    "seendate": "2026-12-08T21:27:41.000Z",
+    "id": "Rome",
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lon": 12.5,
+    "timezone": "Europe/Rome",
+    "headline": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
+    "headlineUrl": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+    "seendate": "2026-12-09T06:49:16.000Z",
+    "articleCount": 9,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+        "seendate": "2026-12-09T06:49:16.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+        "seendate": "2026-12-09T06:49:16.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+        "seendate": "2026-12-09T06:49:16.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
+      },
+      {
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Riyadh",
+    "name": "Riyadh",
+    "country": "SA",
+    "lat": 24.69,
+    "lon": 46.72,
+    "timezone": "Asia/Riyadh",
+    "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-09T10:33:42.000Z",
     "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-        "seendate": "2026-12-08T21:27:41.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T10:33:42.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-        "seendate": "2026-12-08T21:27:41.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T10:33:42.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
       },
       {
-        "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
-        "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-        "seendate": "2026-12-08T19:36:06.000Z",
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T10:33:42.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T10:33:42.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T10:33:42.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T10:33:42.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+        "seendate": "2026-12-06T23:01:33.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -45,54 +192,14 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
-        "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-        "seendate": "2026-12-08T19:36:06.000Z",
+        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+        "seendate": "2026-12-06T23:01:33.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-        "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-        "seendate": "2026-12-08T17:23:03.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-        "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-        "seendate": "2026-12-08T17:23:03.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "China and Russia pledge closer security ties at Beijing talks",
-        "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
-        "seendate": "2026-12-08T17:06:10.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "China and Russia pledge closer security ties at Beijing talks",
-        "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
-        "seendate": "2026-12-08T17:06:10.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
       }
     ]
   },
@@ -174,69 +281,59 @@
     ]
   },
   {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-    "headlineUrl": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-    "seendate": "2026-12-08T19:00:00.000Z",
-    "articleCount": 5,
+    "id": "Beijing",
+    "name": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lon": 116.41,
+    "timezone": "Asia/Shanghai",
+    "headline": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+    "headlineUrl": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+    "seendate": "2026-12-09T03:38:55.000Z",
+    "articleCount": 4,
     "categories": [
-      "climate-watch"
+      "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-        "seendate": "2026-12-08T19:00:00.000Z",
-        "source_domain": "npr.org",
+        "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+        "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+        "seendate": "2026-12-09T03:38:55.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
-          "climate-watch"
+          "armed-conflict"
         ],
-        "source_category": "natural-disaster"
+        "source_category": "political-repression"
       },
       {
-        "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-        "seendate": "2026-12-08T19:00:00.000Z",
-        "source_domain": "npr.org",
+        "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+        "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+        "seendate": "2026-12-09T03:38:55.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
-          "climate-watch"
+          "armed-conflict"
         ],
-        "source_category": "climate-watch"
+        "source_category": "democracy-crisis"
       },
       {
-        "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-        "seendate": "2026-12-08T19:00:00.000Z",
-        "source_domain": "npr.org",
+        "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+        "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+        "seendate": "2026-12-08T19:36:07.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
-          "climate-watch"
+          "armed-conflict"
         ],
-        "source_category": "culture-wars"
+        "source_category": "political-repression"
       },
       {
-        "title": "Pakistan’s desert communities face a deepening climate crisis",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
-        "seendate": "2026-12-08T18:09:05.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+        "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+        "seendate": "2026-12-08T19:36:07.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
-          "climate-watch"
+          "armed-conflict"
         ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Pakistan’s desert communities face a deepening climate crisis",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
-        "seendate": "2026-12-08T18:09:05.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "humanitarian"
+        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -247,65 +344,18 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "&apos;NAZA&apos; filmmakers expose Israeli military&apos;s killing of civilians in Gaza",
-    "headlineUrl": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-    "seendate": "2026-12-08T20:34:56.000Z",
-    "articleCount": 3,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "&apos;NAZA&apos; filmmakers expose Israeli military&apos;s killing of civilians in Gaza",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-        "seendate": "2026-12-08T20:34:56.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "&apos;NAZA&apos; filmmakers expose Israeli military&apos;s killing of civilians in Gaza",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-        "seendate": "2026-12-08T20:34:56.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "&apos;NAZA&apos; filmmakers expose Israeli military&apos;s killing of civilians in Gaza",
-        "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-        "seendate": "2026-12-08T20:34:56.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Madrid",
-    "name": "Madrid",
-    "country": "ES",
-    "lat": 40.42,
-    "lon": -3.7,
-    "timezone": "Europe/Madrid",
-    "headline": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
-    "headlineUrl": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
-    "seendate": "2026-12-08T19:03:05.000Z",
+    "headline": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
+    "seendate": "2026-12-09T08:09:37.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
-        "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
-        "seendate": "2026-12-08T19:03:05.000Z",
+        "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
+        "seendate": "2026-12-09T08:09:37.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -313,9 +363,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
-        "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
-        "seendate": "2026-12-08T19:03:05.000Z",
+        "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
+        "seendate": "2026-12-09T08:09:37.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -325,39 +375,39 @@
     ]
   },
   {
-    "id": "Riyadh",
-    "name": "Riyadh",
-    "country": "SA",
-    "lat": 24.69,
-    "lon": 46.72,
-    "timezone": "Asia/Riyadh",
-    "headline": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-    "headlineUrl": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-    "seendate": "2026-12-06T23:01:33.000Z",
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+    "headlineUrl": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+    "seendate": "2026-12-09T07:37:51.000Z",
     "articleCount": 2,
     "categories": [
-      "armed-conflict"
+      "political-repression"
     ],
     "articles": [
       {
-        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-        "seendate": "2026-12-06T23:01:33.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+        "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+        "seendate": "2026-12-09T07:37:51.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
-          "armed-conflict"
+          "political-repression"
         ],
-        "source_category": "political-repression"
+        "source_category": "armed-conflict"
       },
       {
-        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-        "seendate": "2026-12-06T23:01:33.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+        "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+        "seendate": "2026-12-09T07:37:51.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
-          "armed-conflict"
+          "political-repression"
         ],
-        "source_category": "democracy-crisis"
+        "source_category": "humanitarian"
       }
     ]
   }
