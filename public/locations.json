@@ -1,53 +1,23 @@
 [
   {
-    "id": "Rome",
-    "name": "Rome",
-    "country": "IT",
-    "lat": 41.9,
-    "lon": 12.5,
-    "timezone": "Europe/Rome",
-    "headline": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
-    "headlineUrl": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-    "seendate": "2026-12-09T06:49:16.000Z",
-    "articleCount": 9,
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-09T19:29:10.000Z",
+    "articleCount": 12,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
-        "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-        "seendate": "2026-12-09T06:49:16.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
-        "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-        "seendate": "2026-12-09T06:49:16.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
-        "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-        "seendate": "2026-12-09T06:49:16.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      },
-      {
-        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T22:09:55.000Z",
+        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T19:29:10.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -55,9 +25,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T22:09:55.000Z",
+        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T19:29:10.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -65,9 +35,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T22:09:55.000Z",
+        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T19:29:10.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -75,9 +45,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T22:09:55.000Z",
+        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T19:29:10.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -85,9 +55,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T22:09:55.000Z",
+        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T19:29:10.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -95,9 +65,69 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T22:09:55.000Z",
+        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-09T19:29:10.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T23:10:52.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T23:10:52.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T23:10:52.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T23:10:52.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T23:10:52.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T23:10:52.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -116,7 +146,7 @@
     "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
     "headlineUrl": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
     "seendate": "2026-12-09T10:33:42.000Z",
-    "articleCount": 8,
+    "articleCount": 6,
     "categories": [
       "armed-conflict"
     ],
@@ -180,48 +210,28 @@
           "armed-conflict"
         ],
         "source_category": "climate-watch"
-      },
-      {
-        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-        "seendate": "2026-12-06T23:01:33.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-        "seendate": "2026-12-06T23:01:33.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
       }
     ]
   },
   {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "What we know about New York subway killing of chef Liang Jie Cai",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-08T23:10:52.000Z",
+    "id": "Rome",
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lon": 12.5,
+    "timezone": "Europe/Rome",
+    "headline": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+    "headlineUrl": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-08T22:09:55.000Z",
     "articleCount": 6,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "What we know about New York subway killing of chef Liang Jie Cai",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T23:10:52.000Z",
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -229,9 +239,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "What we know about New York subway killing of chef Liang Jie Cai",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T23:10:52.000Z",
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -239,9 +249,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "What we know about New York subway killing of chef Liang Jie Cai",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T23:10:52.000Z",
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -249,9 +259,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "What we know about New York subway killing of chef Liang Jie Cai",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T23:10:52.000Z",
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -259,9 +269,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "What we know about New York subway killing of chef Liang Jie Cai",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T23:10:52.000Z",
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -269,9 +279,9 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "What we know about New York subway killing of chef Liang Jie Cai",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-08T23:10:52.000Z",
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-08T22:09:55.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -338,24 +348,24 @@
     ]
   },
   {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
-    "seendate": "2026-12-09T08:09:37.000Z",
+    "id": "Madrid",
+    "name": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lon": -3.7,
+    "timezone": "Europe/Madrid",
+    "headline": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+    "headlineUrl": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
+    "seendate": "2026-12-09T22:10:15.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
-        "seendate": "2026-12-09T08:09:37.000Z",
+        "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+        "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
+        "seendate": "2026-12-09T22:10:15.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -363,49 +373,12 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
-        "seendate": "2026-12-09T08:09:37.000Z",
+        "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+        "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
+        "seendate": "2026-12-09T22:10:15.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
-    "headlineUrl": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
-    "seendate": "2026-12-09T07:37:51.000Z",
-    "articleCount": 2,
-    "categories": [
-      "political-repression"
-    ],
-    "articles": [
-      {
-        "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
-        "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
-        "seendate": "2026-12-09T07:37:51.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
-        "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
-        "seendate": "2026-12-09T07:37:51.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "political-repression"
         ],
         "source_category": "humanitarian"
       }
