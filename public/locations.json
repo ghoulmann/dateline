@@ -174,44 +174,24 @@
     ]
   },
   {
-    "id": "New York",
-    "name": "New York",
+    "id": "Washington",
+    "name": "Washington",
     "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
+    "lat": 38.91,
+    "lon": -77.04,
     "timezone": "America/New_York",
-    "headline": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
-    "seendate": "2026-12-12T20:28:26.000Z",
+    "headline": "Judge blocks Trump&apos;s DC golf course redo, in latest setback for the president&apos;s Washington revamp",
+    "headlineUrl": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+    "seendate": "2026-12-13T12:04:23.000Z",
     "articleCount": 5,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
-        "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
-        "seendate": "2026-12-12T20:28:26.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
-        "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
-        "seendate": "2026-12-12T20:28:26.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
-        "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-        "seendate": "2026-12-12T18:21:24.000Z",
+        "title": "Judge blocks Trump&apos;s DC golf course redo, in latest setback for the president&apos;s Washington revamp",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+        "seendate": "2026-12-13T12:04:23.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -219,9 +199,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
-        "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-        "seendate": "2026-12-12T18:21:24.000Z",
+        "title": "Judge blocks Trump&apos;s DC golf course redo, in latest setback for the president&apos;s Washington revamp",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+        "seendate": "2026-12-13T12:04:23.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -229,143 +209,15 @@
         "source_category": "climate-watch"
       },
       {
-        "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
-        "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-        "seendate": "2026-12-12T18:21:24.000Z",
+        "title": "Judge blocks Trump&apos;s DC golf course redo, in latest setback for the president&apos;s Washington revamp",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+        "seendate": "2026-12-13T12:04:23.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Rome",
-    "name": "Rome",
-    "country": "IT",
-    "lat": 41.9,
-    "lon": 12.5,
-    "timezone": "Europe/Rome",
-    "headline": "Italian police fire water cannon as clashes erupt at Rome protest",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
-    "seendate": "2026-12-12T20:55:33.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Italian police fire water cannon as clashes erupt at Rome protest",
-        "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
-        "seendate": "2026-12-12T20:55:33.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
       },
-      {
-        "title": "Italian police fire water cannon as clashes erupt at Rome protest",
-        "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
-        "seendate": "2026-12-12T20:55:33.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Madrid",
-    "name": "Madrid",
-    "country": "ES",
-    "lat": 40.42,
-    "lon": -3.7,
-    "timezone": "Europe/Madrid",
-    "headline": "Barcelona move 11 points clear of Real Madrid with 6-0 win over Malaga",
-    "headlineUrl": "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead?traffic_source=rss",
-    "seendate": "2026-12-12T20:07:06.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Barcelona move 11 points clear of Real Madrid with 6-0 win over Malaga",
-        "url": "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead?traffic_source=rss",
-        "seendate": "2026-12-12T20:07:06.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Barcelona move 11 points clear of Real Madrid with 6-0 win over Malaga",
-        "url": "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead?traffic_source=rss",
-        "seendate": "2026-12-12T20:07:06.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Paris",
-    "name": "Paris",
-    "country": "FR",
-    "lat": 48.86,
-    "lon": 2.35,
-    "timezone": "Europe/Paris",
-    "headline": "Paris protesters demand French news channel CNews be taken off air",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
-    "seendate": "2026-12-12T19:40:31.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Paris protesters demand French news channel CNews be taken off air",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
-        "seendate": "2026-12-12T19:40:31.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Paris protesters demand French news channel CNews be taken off air",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
-        "seendate": "2026-12-12T19:40:31.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Washington",
-    "name": "Washington",
-    "country": "US",
-    "lat": 38.91,
-    "lon": -77.04,
-    "timezone": "America/New_York",
-    "headline": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
-    "headlineUrl": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
-    "seendate": "2026-12-11T07:48:07.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
       {
         "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
         "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
@@ -380,6 +232,80 @@
         "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
         "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
         "seendate": "2026-12-11T07:48:07.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Tripoli",
+    "name": "Tripoli",
+    "country": "LY",
+    "lat": 32.9,
+    "lon": 13.18,
+    "timezone": "Africa/Tripoli",
+    "headline": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+    "seendate": "2026-12-13T10:53:09.000Z",
+    "articleCount": 2,
+    "categories": [
+      "democracy-crisis"
+    ],
+    "articles": [
+      {
+        "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+        "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+        "seendate": "2026-12-13T10:53:09.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+        "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+        "seendate": "2026-12-13T10:53:09.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "democracy-crisis"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+    "headlineUrl": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+    "seendate": "2026-12-13T12:36:45.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+        "seendate": "2026-12-13T12:36:45.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+        "seendate": "2026-12-13T12:36:45.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
