@@ -1,5 +1,122 @@
 [
   {
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+    "seendate": "2026-12-16T20:04:59.000Z",
+    "articleCount": 10,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+        "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+        "seendate": "2026-12-16T20:04:59.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+        "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+        "seendate": "2026-12-16T20:04:59.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+        "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+        "seendate": "2026-12-16T19:53:55.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+        "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+        "seendate": "2026-12-16T19:53:55.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+        "seendate": "2026-12-16T18:53:17.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+        "seendate": "2026-12-16T18:53:17.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+        "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+        "seendate": "2026-12-16T17:52:13.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+        "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+        "seendate": "2026-12-16T17:52:13.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+        "seendate": "2026-12-16T16:15:23.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+        "seendate": "2026-12-16T16:15:23.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
     "id": "Nairobi",
     "name": "Nairobi",
     "country": "KE",
@@ -77,71 +194,24 @@
     ]
   },
   {
-    "id": "Washington",
-    "name": "Washington",
-    "country": "US",
-    "lat": 38.91,
-    "lon": -77.04,
-    "timezone": "America/New_York",
-    "headline": "Supreme Court denies Washington teen&apos;s request to ban trans athletes in school sports",
-    "headlineUrl": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-    "seendate": "2026-12-16T02:03:40.000Z",
-    "articleCount": 3,
-    "categories": [
-      "democracy-crisis"
-    ],
-    "articles": [
-      {
-        "title": "Supreme Court denies Washington teen&apos;s request to ban trans athletes in school sports",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-        "seendate": "2026-12-16T02:03:40.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Supreme Court denies Washington teen&apos;s request to ban trans athletes in school sports",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-        "seendate": "2026-12-16T02:03:40.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Supreme Court denies Washington teen&apos;s request to ban trans athletes in school sports",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-        "seendate": "2026-12-16T02:03:40.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "democracy-crisis"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Tunis",
-    "name": "Tunis",
-    "country": "TN",
-    "lat": 36.82,
-    "lon": 10.17,
-    "timezone": "Africa/Tunis",
-    "headline": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
-    "seendate": "2026-12-16T12:10:26.000Z",
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+    "seendate": "2026-12-16T22:32:00.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-        "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
-        "seendate": "2026-12-16T12:10:26.000Z",
+        "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+        "seendate": "2026-12-16T22:32:00.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -149,46 +219,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-        "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
-        "seendate": "2026-12-16T12:10:26.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-    "headlineUrl": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-    "seendate": "2026-12-16T09:26:09.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-        "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-        "seendate": "2026-12-16T09:26:09.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-        "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-        "seendate": "2026-12-16T09:26:09.000Z",
+        "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+        "seendate": "2026-12-16T22:32:00.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -204,33 +237,33 @@
     "lat": 40.71,
     "lon": -74.01,
     "timezone": "America/New_York",
-    "headline": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-    "headlineUrl": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-    "seendate": "2026-12-13T20:17:29.000Z",
+    "headline": "New York AG probes Nvidia board on CEO’s affair",
+    "headlineUrl": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+    "seendate": "2026-12-16T19:24:52.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-        "seendate": "2026-12-13T20:17:29.000Z",
-        "source_domain": "nytimes.com",
+        "title": "New York AG probes Nvidia board on CEO’s affair",
+        "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+        "seendate": "2026-12-16T19:24:52.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "political-repression"
+        "source_category": "armed-conflict"
       },
       {
-        "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-        "seendate": "2026-12-13T20:17:29.000Z",
-        "source_domain": "nytimes.com",
+        "title": "New York AG probes Nvidia board on CEO’s affair",
+        "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+        "seendate": "2026-12-16T19:24:52.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "democracy-crisis"
+        "source_category": "humanitarian"
       }
     ]
   }
