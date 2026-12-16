@@ -1,102 +1,5 @@
 [
   {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "Three people injured after planes clip tails at JFK airport in New York",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-15T12:51:18.000Z",
-    "articleCount": 8,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Three people injured after planes clip tails at JFK airport in New York",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-15T12:51:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Three people injured after planes clip tails at JFK airport in New York",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-15T12:51:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Three people injured after planes clip tails at JFK airport in New York",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-15T12:51:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Three people injured after planes clip tails at JFK airport in New York",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-15T12:51:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Three people injured after planes clip tails at JFK airport in New York",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-15T12:51:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Three people injured after planes clip tails at JFK airport in New York",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-15T12:51:18.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-        "seendate": "2026-12-13T20:17:29.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-        "seendate": "2026-12-13T20:17:29.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
     "id": "Nairobi",
     "name": "Nairobi",
     "country": "KE",
@@ -174,83 +77,6 @@
     ]
   },
   {
-    "id": "Lagos",
-    "name": "Lagos",
-    "country": "NG",
-    "lat": 6.52,
-    "lon": 3.36,
-    "timezone": "Africa/Lagos",
-    "headline": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-14T14:56:59.000Z",
-    "articleCount": 6,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-        "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-14T14:56:59.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-        "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-14T14:56:59.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-        "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-14T14:56:59.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-        "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-14T14:56:59.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-        "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-14T14:56:59.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-        "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-14T14:56:59.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
     "id": "Washington",
     "name": "Washington",
     "country": "US",
@@ -298,61 +124,24 @@
     ]
   },
   {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-    "seendate": "2026-12-16T02:09:22.000Z",
-    "articleCount": 2,
-    "categories": [
-      "political-repression"
-    ],
-    "articles": [
-      {
-        "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-        "seendate": "2026-12-16T02:09:22.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-        "seendate": "2026-12-16T02:09:22.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Berlin",
-    "name": "Berlin",
-    "country": "DE",
-    "lat": 52.52,
-    "lon": 13.4,
-    "timezone": "Europe/Berlin",
-    "headline": "Apartment evictions spark violent clashes in Berlin",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-    "seendate": "2026-12-16T00:02:33.000Z",
+    "id": "Tunis",
+    "name": "Tunis",
+    "country": "TN",
+    "lat": 36.82,
+    "lon": 10.17,
+    "timezone": "Africa/Tunis",
+    "headline": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+    "seendate": "2026-12-16T12:10:26.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Apartment evictions spark violent clashes in Berlin",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-        "seendate": "2026-12-16T00:02:33.000Z",
+        "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+        "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+        "seendate": "2026-12-16T12:10:26.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -360,46 +149,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Apartment evictions spark violent clashes in Berlin",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-        "seendate": "2026-12-16T00:02:33.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Tehran",
-    "name": "Tehran",
-    "country": "IR",
-    "lat": 35.69,
-    "lon": 51.39,
-    "timezone": "Asia/Tehran",
-    "headline": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-    "headlineUrl": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-    "seendate": "2026-12-16T00:00:00.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-        "seendate": "2026-12-16T00:00:00.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-        "seendate": "2026-12-16T00:00:00.000Z",
+        "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+        "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+        "seendate": "2026-12-16T12:10:26.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -415,18 +167,18 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-    "seendate": "2026-12-15T23:22:31.000Z",
+    "headline": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+    "headlineUrl": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+    "seendate": "2026-12-16T09:26:09.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-        "seendate": "2026-12-15T23:22:31.000Z",
+        "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+        "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+        "seendate": "2026-12-16T09:26:09.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -434,14 +186,51 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-        "seendate": "2026-12-15T23:22:31.000Z",
+        "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+        "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+        "seendate": "2026-12-16T09:26:09.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+    "headlineUrl": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+    "seendate": "2026-12-13T20:17:29.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+        "seendate": "2026-12-13T20:17:29.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+        "seendate": "2026-12-13T20:17:29.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   }
