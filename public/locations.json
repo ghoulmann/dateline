@@ -6,18 +6,59 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-    "headlineUrl": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-    "seendate": "2026-12-17T13:12:19.000Z",
+    "headline": "Qatar grant aims to ease Gaza’s fuel crisis",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+    "seendate": "2026-12-17T18:17:15.000Z",
     "articleCount": 6,
     "categories": [
-      "armed-conflict"
+      "armed-conflict",
+      "natural-disaster"
     ],
     "articles": [
       {
+        "title": "Qatar grant aims to ease Gaza’s fuel crisis",
+        "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+        "seendate": "2026-12-17T18:17:15.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Qatar grant aims to ease Gaza’s fuel crisis",
+        "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+        "seendate": "2026-12-17T18:17:15.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+        "seendate": "2026-12-17T16:42:17.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+        "seendate": "2026-12-17T16:42:17.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
         "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
         "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-        "seendate": "2026-12-17T13:12:19.000Z",
+        "seendate": "2026-12-17T15:03:19.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -27,52 +68,89 @@
       {
         "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
         "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-        "seendate": "2026-12-17T13:12:19.000Z",
+        "seendate": "2026-12-17T15:03:19.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
-      },
+      }
+    ]
+  },
+  {
+    "id": "Lima",
+    "name": "Lima",
+    "country": "PE",
+    "lat": -12.05,
+    "lon": -77.04,
+    "timezone": "America/Lima",
+    "headline": "Five countries first to receive cash from UN loss and damage climate fund",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-17T16:38:34.000Z",
+    "articleCount": 6,
+    "categories": [
+      "climate-watch"
+    ],
+    "articles": [
       {
-        "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-        "url": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
-        "seendate": "2026-12-17T11:42:25.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-17T16:38:34.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-        "url": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
-        "seendate": "2026-12-17T11:42:25.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-17T16:38:34.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
         "source_category": "humanitarian"
       },
       {
-        "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-        "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-        "seendate": "2026-12-17T10:22:54.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-17T16:38:34.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-        "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-        "seendate": "2026-12-17T10:22:54.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-17T16:38:34.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "humanitarian"
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-17T16:38:34.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-17T16:38:34.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "climate-watch"
       }
     ]
   },
@@ -227,6 +305,90 @@
           "armed-conflict"
         ],
         "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Washington",
+    "name": "Washington",
+    "country": "US",
+    "lat": 38.91,
+    "lon": -77.04,
+    "timezone": "America/New_York",
+    "headline": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+    "headlineUrl": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+    "seendate": "2026-12-17T16:34:58.000Z",
+    "articleCount": 3,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+        "seendate": "2026-12-17T16:34:58.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+        "seendate": "2026-12-17T16:34:58.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+        "seendate": "2026-12-17T16:34:58.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
+      }
+    ]
+  },
+  {
+    "id": "Tunis",
+    "name": "Tunis",
+    "country": "TN",
+    "lat": 36.82,
+    "lon": 10.17,
+    "timezone": "Africa/Tunis",
+    "headline": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+    "seendate": "2026-12-17T18:28:15.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+        "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+        "seendate": "2026-12-17T18:28:15.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+        "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+        "seendate": "2026-12-17T18:28:15.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   }
