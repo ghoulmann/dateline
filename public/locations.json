@@ -1,140 +1,161 @@
 [
   {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-18T02:02:10.000Z",
-    "articleCount": 10,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T02:02:10.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T02:02:10.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T02:02:10.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T02:02:10.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T02:02:10.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T02:02:10.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-        "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-        "seendate": "2026-12-18T00:07:56.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-        "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-        "seendate": "2026-12-18T00:07:56.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-        "seendate": "2026-12-17T15:03:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-        "seendate": "2026-12-17T15:03:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
     "id": "New York",
     "name": "New York",
     "country": "US",
     "lat": 40.71,
     "lon": -74.01,
     "timezone": "America/New_York",
-    "headline": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
-    "seendate": "2026-12-18T02:37:58.000Z",
-    "articleCount": 8,
+    "headline": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-18T01:30:09.000Z",
+    "articleCount": 12,
+    "categories": [
+      "political-repression",
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T01:30:09.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "political-repression"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T01:30:09.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "political-repression"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T01:30:09.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "political-repression"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T01:30:09.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "political-repression"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T01:30:09.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "political-repression"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T01:30:09.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "political-repression"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-16T21:30:21.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-16T21:30:21.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-16T21:30:21.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-16T21:30:21.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-16T21:30:21.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-16T21:30:21.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+    "seendate": "2026-12-18T13:54:52.000Z",
+    "articleCount": 10,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-        "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
-        "seendate": "2026-12-18T02:37:58.000Z",
+        "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+        "seendate": "2026-12-18T13:54:52.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -142,9 +163,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-        "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
-        "seendate": "2026-12-18T02:37:58.000Z",
+        "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+        "seendate": "2026-12-18T13:54:52.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -152,183 +173,106 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+        "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+        "seendate": "2026-12-18T12:17:57.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+        "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+        "seendate": "2026-12-18T12:17:57.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
       },
       {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+        "seendate": "2026-12-18T12:01:00.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "natural-disaster"
+        "source_category": "armed-conflict"
       },
       {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+        "seendate": "2026-12-18T12:01:00.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "1-month-old baby dies from extreme cold in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-18T11:14:11.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "1-month-old baby dies from extreme cold in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-18T11:14:11.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+        "seendate": "2026-12-17T15:03:20.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+        "seendate": "2026-12-17T15:03:20.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
-      },
-      {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
       }
     ]
   },
   {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "New climate fund approves first tranche of $84m for five countries",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-    "seendate": "2026-12-17T23:59:52.000Z",
-    "articleCount": 8,
-    "categories": [
-      "climate-watch"
-    ],
-    "articles": [
-      {
-        "title": "New climate fund approves first tranche of $84m for five countries",
-        "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-        "seendate": "2026-12-17T23:59:52.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "New climate fund approves first tranche of $84m for five countries",
-        "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-        "seendate": "2026-12-17T23:59:52.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T16:38:34.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T16:38:34.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T16:38:34.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T16:38:34.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T16:38:34.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T16:38:34.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Djibouti",
-    "name": "Djibouti",
-    "country": "DJ",
-    "lat": 11.59,
-    "lon": 43.15,
-    "timezone": "Africa/Djibouti",
-    "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-17T14:42:20.000Z",
+    "id": "Moscow",
+    "name": "Moscow",
+    "country": "RU",
+    "lat": 55.75,
+    "lon": 37.62,
+    "timezone": "Europe/Moscow",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-18T14:44:23.000Z",
     "articleCount": 6,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T14:42:20.000Z",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T14:44:23.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -336,9 +280,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T14:42:20.000Z",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T14:44:23.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -346,9 +290,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T14:42:20.000Z",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T14:44:23.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -356,9 +300,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T14:42:20.000Z",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T14:44:23.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -366,9 +310,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T14:42:20.000Z",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T14:44:23.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -376,14 +320,71 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-17T14:42:20.000Z",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-18T14:44:23.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Garbage piles up in Beirut amid Hezbollah protests",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+    "seendate": "2026-12-18T14:22:23.000Z",
+    "articleCount": 4,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Garbage piles up in Beirut amid Hezbollah protests",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+        "seendate": "2026-12-18T14:22:23.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Garbage piles up in Beirut amid Hezbollah protests",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+        "seendate": "2026-12-18T14:22:23.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+        "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+        "seendate": "2026-12-18T10:02:05.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+        "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+        "seendate": "2026-12-18T10:02:05.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -394,18 +395,18 @@
     "lat": 38.91,
     "lon": -77.04,
     "timezone": "America/New_York",
-    "headline": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-    "headlineUrl": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-    "seendate": "2026-12-17T16:34:58.000Z",
+    "headline": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+    "headlineUrl": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+    "seendate": "2026-12-18T10:00:00.000Z",
     "articleCount": 3,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-        "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-        "seendate": "2026-12-17T16:34:58.000Z",
+        "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+        "seendate": "2026-12-18T10:00:00.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -413,9 +414,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-        "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-        "seendate": "2026-12-17T16:34:58.000Z",
+        "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+        "seendate": "2026-12-18T10:00:00.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -423,9 +424,9 @@
         "source_category": "climate-watch"
       },
       {
-        "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-        "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-        "seendate": "2026-12-17T16:34:58.000Z",
+        "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+        "seendate": "2026-12-18T10:00:00.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -435,39 +436,49 @@
     ]
   },
   {
-    "id": "Tunis",
-    "name": "Tunis",
-    "country": "TN",
-    "lat": 36.82,
-    "lon": 10.17,
-    "timezone": "Africa/Tunis",
-    "headline": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-    "seendate": "2026-12-17T22:40:03.000Z",
-    "articleCount": 2,
+    "id": "Lima",
+    "name": "Lima",
+    "country": "PE",
+    "lat": -12.05,
+    "lon": -77.04,
+    "timezone": "America/Lima",
+    "headline": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+    "headlineUrl": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+    "seendate": "2026-12-18T10:00:00.000Z",
+    "articleCount": 3,
     "categories": [
-      "armed-conflict"
+      "climate-watch"
     ],
     "articles": [
       {
-        "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-        "seendate": "2026-12-17T22:40:03.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+        "seendate": "2026-12-18T10:00:00.000Z",
+        "source_domain": "npr.org",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-        "seendate": "2026-12-17T22:40:03.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+        "seendate": "2026-12-18T10:00:00.000Z",
+        "source_domain": "npr.org",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "humanitarian"
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+        "seendate": "2026-12-18T10:00:00.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "culture-wars"
       }
     ]
   }
