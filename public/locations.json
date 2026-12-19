@@ -9,7 +9,7 @@
     "headline": "Jerusalem’s Latin Patriarch visits Gaza City",
     "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
     "seendate": "2026-12-19T19:28:57.000Z",
-    "articleCount": 8,
+    "articleCount": 6,
     "categories": [
       "armed-conflict"
     ],
@@ -48,26 +48,6 @@
         "title": "Gaza family mourns mother and daughter killed in Israeli strike",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
         "seendate": "2026-12-19T17:20:20.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-        "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-        "seendate": "2026-12-19T13:33:31.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-        "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-        "seendate": "2026-12-19T13:33:31.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -174,6 +154,43 @@
     ]
   },
   {
+    "id": "London",
+    "name": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "timezone": "Europe/London",
+    "headline": "Why does London say Wallahi?",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+    "seendate": "2026-12-19T19:52:46.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Why does London say Wallahi?",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+        "seendate": "2026-12-19T19:52:46.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Why does London say Wallahi?",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+        "seendate": "2026-12-19T19:52:46.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
     "id": "Sanaa",
     "name": "Sanaa",
     "country": "YE",
@@ -239,43 +256,6 @@
         "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
         "seendate": "2026-12-19T15:11:58.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Madrid",
-    "name": "Madrid",
-    "country": "ES",
-    "lat": 40.42,
-    "lon": -3.7,
-    "timezone": "Europe/Madrid",
-    "headline": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-    "headlineUrl": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-    "seendate": "2026-12-19T11:55:53.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-        "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-        "seendate": "2026-12-19T11:55:53.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-        "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-        "seendate": "2026-12-19T11:55:53.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
