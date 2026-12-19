@@ -1,161 +1,23 @@
 [
   {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-18T01:30:09.000Z",
-    "articleCount": 12,
-    "categories": [
-      "political-repression",
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T01:30:09.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T01:30:09.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T01:30:09.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T01:30:09.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T01:30:09.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-18T01:30:09.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "political-repression"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-16T21:30:21.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-    "seendate": "2026-12-18T18:23:18.000Z",
-    "articleCount": 8,
+    "id": "Tehran",
+    "name": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lon": 51.39,
+    "timezone": "Asia/Tehran",
+    "headline": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+    "headlineUrl": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+    "seendate": "2026-12-19T00:00:00.000Z",
+    "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-        "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-        "seendate": "2026-12-18T18:23:18.000Z",
+        "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+        "seendate": "2026-12-19T00:00:00.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -163,74 +25,14 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-        "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-        "seendate": "2026-12-18T18:23:18.000Z",
+        "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+        "seendate": "2026-12-19T00:00:00.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
-      },
-      {
-        "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-        "seendate": "2026-12-18T17:38:45.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-        "seendate": "2026-12-18T17:38:45.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-        "seendate": "2026-12-18T13:54:52.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-        "seendate": "2026-12-18T13:54:52.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-        "seendate": "2026-12-17T15:03:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-        "seendate": "2026-12-17T15:03:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -241,34 +43,14 @@
     "lat": 33.89,
     "lon": 35.5,
     "timezone": "Asia/Beirut",
-    "headline": "Garbage piles up in Beirut amid Hezbollah protests",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-    "seendate": "2026-12-18T14:22:23.000Z",
-    "articleCount": 4,
+    "headline": "Hezbollah Demonstrations Shut Down Beirut Streets",
+    "headlineUrl": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+    "seendate": "2026-12-18T10:02:05.000Z",
+    "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
-      {
-        "title": "Garbage piles up in Beirut amid Hezbollah protests",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-        "seendate": "2026-12-18T14:22:23.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Garbage piles up in Beirut amid Hezbollah protests",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-        "seendate": "2026-12-18T14:22:23.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
       {
         "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
         "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
@@ -283,6 +65,43 @@
         "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
         "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
         "seendate": "2026-12-18T10:02:05.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+    "headlineUrl": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+    "seendate": "2026-12-17T15:03:20.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+        "seendate": "2026-12-17T15:03:20.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+        "seendate": "2026-12-17T15:03:20.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
