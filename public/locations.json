@@ -6,15 +6,55 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-    "seendate": "2026-12-19T13:33:31.000Z",
+    "headline": "Jerusalem’s Latin Patriarch visits Gaza City",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+    "seendate": "2026-12-19T19:28:57.000Z",
     "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
+        "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+        "seendate": "2026-12-19T19:28:57.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+        "seendate": "2026-12-19T19:28:57.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+        "seendate": "2026-12-19T17:20:20.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+        "seendate": "2026-12-19T17:20:20.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
         "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
         "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
         "seendate": "2026-12-19T13:33:31.000Z",
@@ -28,46 +68,6 @@
         "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
         "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
         "seendate": "2026-12-19T13:33:31.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-        "seendate": "2026-12-19T10:35:14.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-        "seendate": "2026-12-19T10:35:14.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-        "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-        "seendate": "2026-12-19T08:11:10.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-        "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-        "seendate": "2026-12-19T08:11:10.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -93,6 +93,157 @@
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-19T15:59:59.000Z",
+    "articleCount": 6,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-19T15:59:59.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-19T15:59:59.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-19T15:59:59.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-19T15:59:59.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-19T15:59:59.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-19T15:59:59.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Sanaa",
+    "name": "Sanaa",
+    "country": "YE",
+    "lat": 15.36,
+    "lon": 48.22,
+    "timezone": "Asia/Aden",
+    "headline": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+    "seendate": "2026-12-19T17:19:35.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+        "seendate": "2026-12-19T17:19:35.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+        "seendate": "2026-12-19T17:19:35.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Jerusalem",
+    "name": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lon": 35.23,
+    "timezone": "Asia/Jerusalem",
+    "headline": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+    "seendate": "2026-12-19T15:11:58.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+        "seendate": "2026-12-19T15:11:58.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+        "seendate": "2026-12-19T15:11:58.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
@@ -142,7 +293,7 @@
     "timezone": "Asia/Beirut",
     "headline": "Hezbollah Demonstrations Shut Down Beirut Streets",
     "headlineUrl": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-    "seendate": "2026-12-18T10:02:05.000Z",
+    "seendate": "2026-12-19T14:20:43.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
@@ -151,7 +302,7 @@
       {
         "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
         "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-        "seendate": "2026-12-18T10:02:05.000Z",
+        "seendate": "2026-12-19T14:20:43.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -161,12 +312,66 @@
       {
         "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
         "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-        "seendate": "2026-12-18T10:02:05.000Z",
+        "seendate": "2026-12-19T14:20:43.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "Jennifer Beals slept in a New York park before landing her &apos;Flashdance&apos; breakout role",
+    "headlineUrl": "https://www.foxnews.com/entertainment/jennifer-beals-slept-new-york-park-landing-flashdance-breakout-role",
+    "seendate": "2026-12-19T19:00:03.000Z",
+    "articleCount": 1,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Jennifer Beals slept in a New York park before landing her &apos;Flashdance&apos; breakout role",
+        "url": "https://www.foxnews.com/entertainment/jennifer-beals-slept-new-york-park-landing-flashdance-breakout-role",
+        "seendate": "2026-12-19T19:00:03.000Z",
+        "source_domain": "foxnews.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
+      }
+    ]
+  },
+  {
+    "id": "Chicago",
+    "name": "Chicago",
+    "country": "US",
+    "lat": 41.88,
+    "lon": -87.63,
+    "timezone": "America/Chicago",
+    "headline": "&apos;Chicago Med&apos; Star Marlyne Barrett Accused Husband of Cheating Before Her Death",
+    "headlineUrl": "https://www.foxnews.com/entertainment/marlyne-barrett-accused-husband-of-cheating",
+    "seendate": "2026-12-19T13:36:31.000Z",
+    "articleCount": 1,
+    "categories": [
+      "climate-watch"
+    ],
+    "articles": [
+      {
+        "title": "&apos;Chicago Med&apos; Star Marlyne Barrett Accused Husband of Cheating Before Her Death",
+        "url": "https://www.foxnews.com/entertainment/marlyne-barrett-accused-husband-of-cheating",
+        "seendate": "2026-12-19T13:36:31.000Z",
+        "source_domain": "foxnews.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "culture-wars"
       }
     ]
   }
