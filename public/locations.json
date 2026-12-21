@@ -9,7 +9,7 @@
     "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
     "headlineUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
     "seendate": "2026-12-21T03:20:39.000Z",
-    "articleCount": 21,
+    "articleCount": 16,
     "categories": [
       "armed-conflict"
     ],
@@ -75,26 +75,6 @@
         "source_category": "climate-watch"
       },
       {
-        "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-        "seendate": "2026-12-20T19:32:57.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-        "seendate": "2026-12-20T19:32:57.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
         "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
         "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
         "seendate": "2026-12-20T17:45:26.000Z",
@@ -175,36 +155,6 @@
         "source_category": "climate-watch"
       },
       {
-        "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-        "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-        "seendate": "2026-12-20T13:41:34.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-        "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-        "seendate": "2026-12-20T13:41:34.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-        "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-        "seendate": "2026-12-20T13:41:34.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      },
-      {
         "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
         "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
         "seendate": "2026-12-19T14:20:43.000Z",
@@ -223,6 +173,83 @@
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "France’s foreign minister briefly visits Gaza",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+    "seendate": "2026-12-21T16:47:53.000Z",
+    "articleCount": 6,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "France’s foreign minister briefly visits Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+        "seendate": "2026-12-21T16:47:53.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "France’s foreign minister briefly visits Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+        "seendate": "2026-12-21T16:47:53.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "At least three killed after Israel shells UNRWA building in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-21T16:01:21.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "At least three killed after Israel shells UNRWA building in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-21T16:01:21.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "French FM enters Gaza, calls on Israel to lift blockade",
+        "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+        "seendate": "2026-12-21T12:12:28.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "French FM enters Gaza, calls on Israel to lift blockade",
+        "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+        "seendate": "2026-12-21T12:12:28.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
@@ -304,24 +331,24 @@
     ]
   },
   {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-    "seendate": "2026-12-20T20:47:08.000Z",
-    "articleCount": 4,
+    "id": "Jerusalem",
+    "name": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lon": 35.23,
+    "timezone": "Asia/Jerusalem",
+    "headline": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+    "seendate": "2026-12-21T16:51:09.000Z",
+    "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-        "seendate": "2026-12-20T20:47:08.000Z",
+        "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+        "seendate": "2026-12-21T16:51:09.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -329,34 +356,14 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-        "seendate": "2026-12-20T20:47:08.000Z",
+        "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+        "seendate": "2026-12-21T16:51:09.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
-      },
-      {
-        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-        "seendate": "2026-12-17T15:03:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-        "seendate": "2026-12-17T15:03:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -367,34 +374,14 @@
     "lat": 40.71,
     "lon": -74.01,
     "timezone": "America/New_York",
-    "headline": "Local New York governments sue Trump over Lake Ontario name change",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-    "seendate": "2026-12-20T20:40:02.000Z",
-    "articleCount": 3,
+    "headline": "Jennifer Beals slept in a New York park before landing her breakout &apos;Flashdance&apos; role",
+    "headlineUrl": "https://www.foxnews.com/entertainment/jennifer-beals-slept-new-york-park-landing-flashdance-breakout-role",
+    "seendate": "2026-12-19T19:00:03.000Z",
+    "articleCount": 1,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
-      {
-        "title": "Local New York governments sue Trump over Lake Ontario name change",
-        "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-        "seendate": "2026-12-20T20:40:02.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Local New York governments sue Trump over Lake Ontario name change",
-        "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-        "seendate": "2026-12-20T20:40:02.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
       {
         "title": "Jennifer Beals slept in a New York park before landing her breakout &apos;Flashdance&apos; role",
         "url": "https://www.foxnews.com/entertainment/jennifer-beals-slept-new-york-park-landing-flashdance-breakout-role",
@@ -402,70 +389,6 @@
         "source_domain": "foxnews.com",
         "categories": [
           "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Jerusalem",
-    "name": "Jerusalem",
-    "country": "IL",
-    "lat": 31.77,
-    "lon": 35.23,
-    "timezone": "Asia/Jerusalem",
-    "headline": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-    "seendate": "2026-12-20T18:25:29.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-        "seendate": "2026-12-20T18:25:29.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-        "seendate": "2026-12-20T18:25:29.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Chicago",
-    "name": "Chicago",
-    "country": "US",
-    "lat": 41.88,
-    "lon": -87.63,
-    "timezone": "America/Chicago",
-    "headline": "&apos;Chicago Med&apos; Star Marlyne Barrett Accused Husband of Cheating Before Her Death",
-    "headlineUrl": "https://www.foxnews.com/entertainment/marlyne-barrett-accused-husband-of-cheating",
-    "seendate": "2026-12-19T13:36:31.000Z",
-    "articleCount": 1,
-    "categories": [
-      "climate-watch"
-    ],
-    "articles": [
-      {
-        "title": "&apos;Chicago Med&apos; Star Marlyne Barrett Accused Husband of Cheating Before Her Death",
-        "url": "https://www.foxnews.com/entertainment/marlyne-barrett-accused-husband-of-cheating",
-        "seendate": "2026-12-19T13:36:31.000Z",
-        "source_domain": "foxnews.com",
-        "categories": [
-          "climate-watch"
         ],
         "source_category": "culture-wars"
       }
