@@ -6,15 +6,35 @@
     "lat": 33.89,
     "lon": 35.5,
     "timezone": "Asia/Beirut",
-    "headline": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-21T17:38:19.000Z",
+    "headline": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+    "headlineUrl": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+    "seendate": "2026-12-22T13:26:38.000Z",
     "articleCount": 16,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
+        "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+        "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+        "seendate": "2026-12-22T13:26:38.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+        "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+        "seendate": "2026-12-22T13:26:38.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
         "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
         "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&amp;at_campaign=rss",
         "seendate": "2026-12-21T17:38:19.000Z",
@@ -153,26 +173,6 @@
           "armed-conflict"
         ],
         "source_category": "climate-watch"
-      },
-      {
-        "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
-        "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-        "seendate": "2026-12-19T14:20:43.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
-        "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-        "seendate": "2026-12-19T14:20:43.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -183,71 +183,189 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-21T22:44:35.000Z",
-    "articleCount": 6,
+    "headline": "Israeli attacks kill five Palestinians across Gaza",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+    "seendate": "2026-12-22T17:15:14.000Z",
+    "articleCount": 10,
     "categories": [
-      "armed-conflict"
+      "armed-conflict",
+      "humanitarian"
     ],
     "articles": [
       {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-21T22:44:35.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Israeli attacks kill five Palestinians across Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+        "seendate": "2026-12-22T17:15:14.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-21T22:44:35.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Israeli attacks kill five Palestinians across Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+        "seendate": "2026-12-22T17:15:14.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
       },
       {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-21T22:44:35.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+        "seendate": "2026-12-22T15:50:33.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "humanitarian"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+        "seendate": "2026-12-22T15:50:33.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "humanitarian"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Israeli drone strike kills three in central Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+        "seendate": "2026-12-22T13:36:01.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Israeli drone strike kills three in central Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+        "seendate": "2026-12-22T13:36:01.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+        "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+        "seendate": "2026-12-22T13:31:45.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+        "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+        "seendate": "2026-12-22T13:31:45.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+        "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+        "seendate": "2026-12-22T13:00:55.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+        "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+        "seendate": "2026-12-22T13:00:55.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Johannesburg",
+    "name": "Johannesburg",
+    "country": "ZA",
+    "lat": -26.2,
+    "lon": 28.04,
+    "timezone": "Africa/Johannesburg",
+    "headline": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-22T18:05:19.000Z",
+    "articleCount": 6,
+    "categories": [
+      "humanitarian"
+    ],
+    "articles": [
+      {
+        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-22T18:05:19.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "humanitarian"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-22T18:05:19.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "humanitarian"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-22T18:05:19.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "humanitarian"
         ],
         "source_category": "natural-disaster"
       },
       {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-21T22:44:35.000Z",
+        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-22T18:05:19.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
-          "armed-conflict"
+          "humanitarian"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-21T22:44:35.000Z",
+        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-22T18:05:19.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
-          "armed-conflict"
+          "humanitarian"
         ],
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-21T22:44:35.000Z",
+        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-22T18:05:19.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
-          "armed-conflict"
+          "humanitarian"
         ],
         "source_category": "climate-watch"
       }
@@ -408,86 +526,49 @@
     ]
   },
   {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "New York mass shooter convicted of hate crimes, may face death penalty",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-    "seendate": "2026-12-22T03:40:06.000Z",
+    "id": "Quito",
+    "name": "Quito",
+    "country": "EC",
+    "lat": -0.18,
+    "lon": -78.47,
+    "timezone": "America/Guayaquil",
+    "headline": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+    "headlineUrl": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+    "seendate": "2026-12-22T12:20:54.000Z",
     "articleCount": 3,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-        "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-        "seendate": "2026-12-22T03:40:06.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+        "seendate": "2026-12-22T12:20:54.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-        "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-        "seendate": "2026-12-22T03:40:06.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+        "seendate": "2026-12-22T12:20:54.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "humanitarian"
+        "source_category": "climate-watch"
       },
       {
-        "title": "Jennifer Beals slept in a New York park before landing her breakout &apos;Flashdance&apos; role",
-        "url": "https://www.foxnews.com/entertainment/jennifer-beals-slept-new-york-park-landing-flashdance-breakout-role",
-        "seendate": "2026-12-19T19:00:03.000Z",
-        "source_domain": "foxnews.com",
+        "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+        "seendate": "2026-12-22T12:20:54.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Tunis",
-    "name": "Tunis",
-    "country": "TN",
-    "lat": 36.82,
-    "lon": 10.17,
-    "timezone": "Africa/Tunis",
-    "headline": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-    "seendate": "2026-12-22T04:15:33.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-        "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-        "seendate": "2026-12-22T04:15:33.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-        "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-        "seendate": "2026-12-22T04:15:33.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
       }
     ]
   },
