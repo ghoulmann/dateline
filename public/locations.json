@@ -6,14 +6,74 @@
     "lat": 33.89,
     "lon": 35.5,
     "timezone": "Asia/Beirut",
-    "headline": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-    "headlineUrl": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-    "seendate": "2026-12-22T13:26:38.000Z",
-    "articleCount": 16,
+    "headline": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+    "headlineUrl": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+    "seendate": "2026-12-23T10:27:36.000Z",
+    "articleCount": 22,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
+      {
+        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+        "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+        "seendate": "2026-12-23T10:27:36.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+        "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+        "seendate": "2026-12-23T10:27:36.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+        "seendate": "2026-12-23T07:55:34.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+        "seendate": "2026-12-23T07:55:34.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+        "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+        "seendate": "2026-12-23T06:07:12.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+        "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+        "seendate": "2026-12-23T06:07:12.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
       {
         "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
         "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
@@ -408,108 +468,24 @@
     ]
   },
   {
-    "id": "Quito",
-    "name": "Quito",
-    "country": "EC",
-    "lat": -0.18,
-    "lon": -78.47,
-    "timezone": "America/Guayaquil",
-    "headline": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-    "headlineUrl": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-    "seendate": "2026-12-22T12:20:54.000Z",
-    "articleCount": 3,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-        "seendate": "2026-12-22T12:20:54.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-        "seendate": "2026-12-22T12:20:54.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-        "seendate": "2026-12-22T12:20:54.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Istanbul",
-    "name": "Istanbul",
-    "country": "TR",
-    "lat": 41.01,
-    "lon": 28.98,
-    "timezone": "Europe/Istanbul",
-    "headline": "Crane falls onto six-storey apartment building in Istanbul",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-    "seendate": "2026-12-22T22:17:06.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Crane falls onto six-storey apartment building in Istanbul",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-        "seendate": "2026-12-22T22:17:06.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Crane falls onto six-storey apartment building in Istanbul",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-        "seendate": "2026-12-22T22:17:06.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
     "id": "Gaza",
     "name": "Gaza",
     "country": "PS",
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Jerusalem Daily: French FM visits Gaza crossing",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-    "seendate": "2026-12-22T19:39:23.000Z",
-    "articleCount": 2,
+    "headline": "Israeli attacks kill at least four people in Gaza",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+    "seendate": "2026-12-23T10:39:05.000Z",
+    "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Jerusalem Daily: French FM visits Gaza crossing",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-        "seendate": "2026-12-22T19:39:23.000Z",
+        "title": "Israeli attacks kill at least four people in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-23T10:39:05.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -517,14 +493,108 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Jerusalem Daily: French FM visits Gaza crossing",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-        "seendate": "2026-12-22T19:39:23.000Z",
+        "title": "Israeli attacks kill at least four people in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-23T10:39:05.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
+      },
+      {
+        "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-23T08:33:21.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+        "seendate": "2026-12-23T08:33:21.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Rome",
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lon": 12.5,
+    "timezone": "Europe/Rome",
+    "headline": "Why ancient Greece and Rome still matter to the European far right",
+    "headlineUrl": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+    "seendate": "2026-12-23T06:14:47.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Why ancient Greece and Rome still matter to the European far right",
+        "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+        "seendate": "2026-12-23T06:14:47.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Why ancient Greece and Rome still matter to the European far right",
+        "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+        "seendate": "2026-12-23T06:14:47.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Mexico City",
+    "name": "Mexico City",
+    "country": "MX",
+    "lat": 19.43,
+    "lon": -99.13,
+    "timezone": "America/Mexico_City",
+    "headline": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+    "headlineUrl": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "seendate": "2026-12-23T05:00:21.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+        "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+        "seendate": "2026-12-23T05:00:21.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+        "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+        "seendate": "2026-12-23T05:00:21.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   },
