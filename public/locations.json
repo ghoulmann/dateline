@@ -77,6 +77,178 @@
     ]
   },
   {
+    "id": "Jerusalem",
+    "name": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lon": 35.23,
+    "timezone": "Asia/Jerusalem",
+    "headline": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+    "seendate": "2026-12-24T20:30:39.000Z",
+    "articleCount": 4,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+        "seendate": "2026-12-24T20:30:39.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+        "seendate": "2026-12-24T20:30:39.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+        "seendate": "2026-12-24T15:55:10.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+        "seendate": "2026-12-24T15:55:10.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Damascus",
+    "name": "Damascus",
+    "country": "SY",
+    "lat": 33.51,
+    "lon": 36.28,
+    "timezone": "Asia/Damascus",
+    "headline": "Three killed, several injured in Damascus taxi explosion",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+    "seendate": "2026-12-24T19:28:18.000Z",
+    "articleCount": 4,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Three killed, several injured in Damascus taxi explosion",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+        "seendate": "2026-12-24T19:28:18.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Three killed, several injured in Damascus taxi explosion",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+        "seendate": "2026-12-24T19:28:18.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+        "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+        "seendate": "2026-12-24T15:00:34.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+        "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+        "seendate": "2026-12-24T15:00:34.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+    "headlineUrl": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+    "seendate": "2026-12-24T19:39:49.000Z",
+    "articleCount": 4,
+    "categories": [
+      "natural-disaster",
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+        "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+        "seendate": "2026-12-24T19:39:49.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+        "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+        "seendate": "2026-12-24T19:39:49.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+        "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+        "seendate": "2026-12-24T19:39:49.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "culture-wars"
+      },
+      {
+        "title": "50 Cent scores massive legal victory as New York governor erases his criminal past",
+        "url": "https://www.foxnews.com/entertainment/50-cent-scores-massive-legal-victory-new-york-governor-erases-criminal-past",
+        "seendate": "2026-12-22T19:55:31.000Z",
+        "source_domain": "foxnews.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
+      }
+    ]
+  },
+  {
     "id": "Lima",
     "name": "Lima",
     "country": "PE",
@@ -85,7 +257,7 @@
     "timezone": "America/Lima",
     "headline": "The Big Climate Stories You May Have Missed",
     "headlineUrl": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-    "seendate": "2026-12-24T17:27:06.000Z",
+    "seendate": "2026-12-24T17:27:07.000Z",
     "articleCount": 4,
     "categories": [
       "climate-watch"
@@ -94,7 +266,7 @@
       {
         "title": "The Big Climate Stories You May Have Missed",
         "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-        "seendate": "2026-12-24T17:27:06.000Z",
+        "seendate": "2026-12-24T17:27:07.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "climate-watch"
@@ -104,7 +276,7 @@
       {
         "title": "The Big Climate Stories You May Have Missed",
         "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-        "seendate": "2026-12-24T17:27:06.000Z",
+        "seendate": "2026-12-24T17:27:07.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "climate-watch"
@@ -191,150 +363,49 @@
     ]
   },
   {
-    "id": "Jerusalem",
-    "name": "Jerusalem",
-    "country": "IL",
-    "lat": 31.77,
-    "lon": 35.23,
-    "timezone": "Asia/Jerusalem",
-    "headline": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-    "seendate": "2026-12-24T15:55:10.000Z",
-    "articleCount": 2,
+    "id": "Nairobi",
+    "name": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lon": 36.82,
+    "timezone": "Africa/Nairobi",
+    "headline": "Greetings from Nairobi&apos;s Machakos &apos;airport,&apos; a hub for holiday travel",
+    "headlineUrl": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+    "seendate": "2026-12-24T21:27:24.000Z",
+    "articleCount": 3,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-        "seendate": "2026-12-24T15:55:10.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Greetings from Nairobi&apos;s Machakos &apos;airport,&apos; a hub for holiday travel",
+        "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+        "seendate": "2026-12-24T21:27:24.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-        "seendate": "2026-12-24T15:55:10.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Greetings from Nairobi&apos;s Machakos &apos;airport,&apos; a hub for holiday travel",
+        "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+        "seendate": "2026-12-24T21:27:24.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Damascus",
-    "name": "Damascus",
-    "country": "SY",
-    "lat": 33.51,
-    "lon": 36.28,
-    "timezone": "Asia/Damascus",
-    "headline": "Three killed, seven injured in car explosion in Syria’s Damascus",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-    "seendate": "2026-12-24T15:00:34.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-        "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-        "seendate": "2026-12-24T15:00:34.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
+        "source_category": "climate-watch"
       },
       {
-        "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-        "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-        "seendate": "2026-12-24T15:00:34.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Greetings from Nairobi&apos;s Machakos &apos;airport,&apos; a hub for holiday travel",
+        "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+        "seendate": "2026-12-24T21:27:24.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-    "seendate": "2026-12-24T14:36:36.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-        "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-        "seendate": "2026-12-24T14:36:36.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-        "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-        "seendate": "2026-12-24T14:36:36.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Cape Town",
-    "name": "Cape Town",
-    "country": "ZA",
-    "lat": -33.92,
-    "lon": 18.42,
-    "timezone": "Africa/Johannesburg",
-    "headline": "Huge fire rips through hundreds of homes in Cape Town",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-    "seendate": "2026-12-24T13:18:14.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Huge fire rips through hundreds of homes in Cape Town",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-        "seendate": "2026-12-24T13:18:14.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Huge fire rips through hundreds of homes in Cape Town",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-        "seendate": "2026-12-24T13:18:14.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
+        "source_category": "culture-wars"
       }
     ]
   },
@@ -409,33 +480,6 @@
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "50 Cent scores massive legal victory as New York governor erases his criminal past",
-    "headlineUrl": "https://www.foxnews.com/entertainment/50-cent-scores-massive-legal-victory-new-york-governor-erases-criminal-past",
-    "seendate": "2026-12-22T19:55:31.000Z",
-    "articleCount": 1,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "50 Cent scores massive legal victory as New York governor erases his criminal past",
-        "url": "https://www.foxnews.com/entertainment/50-cent-scores-massive-legal-victory-new-york-governor-erases-criminal-past",
-        "seendate": "2026-12-22T19:55:31.000Z",
-        "source_domain": "foxnews.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
       }
     ]
   }
