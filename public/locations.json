@@ -6,38 +6,48 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-    "seendate": "2026-12-26T13:13:59.000Z",
+    "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "headlineUrl": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "seendate": "2026-12-26T17:13:16.000Z",
     "articleCount": 13,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-        "seendate": "2026-12-26T13:13:59.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+        "seendate": "2026-12-26T17:13:16.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-        "seendate": "2026-12-26T13:13:59.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+        "seendate": "2026-12-26T17:13:16.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "humanitarian"
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+        "seendate": "2026-12-26T17:13:16.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
       },
       {
         "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
         "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-        "seendate": "2026-12-26T10:01:56.000Z",
+        "seendate": "2026-12-26T15:33:20.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -47,12 +57,32 @@
       {
         "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
         "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-        "seendate": "2026-12-26T10:01:56.000Z",
+        "seendate": "2026-12-26T15:33:20.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+        "seendate": "2026-12-26T13:13:59.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+        "seendate": "2026-12-26T13:13:59.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       },
       {
         "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -113,11 +143,185 @@
           "armed-conflict"
         ],
         "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-26T18:27:47.000Z",
+    "articleCount": 10,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T18:27:47.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
       },
       {
-        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-        "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-        "seendate": "2026-12-25T12:21:37.000Z",
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T18:27:47.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T18:27:47.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T18:27:47.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T18:27:47.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T18:27:47.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Hezbollah supporters block Beirut airport road as protests resume",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+        "seendate": "2026-12-26T15:42:01.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Hezbollah supporters block Beirut airport road as protests resume",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+        "seendate": "2026-12-26T15:42:01.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+        "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+        "seendate": "2026-12-23T20:25:24.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+        "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+        "seendate": "2026-12-23T20:25:24.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+    "seendate": "2026-12-26T18:44:12.000Z",
+    "articleCount": 7,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+        "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+        "seendate": "2026-12-26T18:44:12.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+        "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+        "seendate": "2026-12-26T18:44:12.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+        "seendate": "2026-12-26T17:51:00.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+        "seendate": "2026-12-26T17:51:00.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "seendate": "2026-12-26T09:09:57.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -125,9 +329,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-        "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-        "seendate": "2026-12-25T12:21:37.000Z",
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "seendate": "2026-12-26T09:09:57.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -135,9 +339,9 @@
         "source_category": "climate-watch"
       },
       {
-        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-        "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-        "seendate": "2026-12-25T12:21:37.000Z",
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "seendate": "2026-12-26T09:09:57.000Z",
         "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
@@ -378,91 +582,24 @@
     ]
   },
   {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-    "headlineUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-    "seendate": "2026-12-26T13:11:01.000Z",
-    "articleCount": 5,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "seendate": "2026-12-26T13:11:01.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "seendate": "2026-12-26T13:11:01.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-        "seendate": "2026-12-26T09:09:57.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-        "seendate": "2026-12-26T09:09:57.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-        "seendate": "2026-12-26T09:09:57.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-    "seendate": "2026-12-26T07:22:36.000Z",
+    "id": "Islamabad",
+    "name": "Islamabad",
+    "country": "PK",
+    "lat": 33.68,
+    "lon": 73.04,
+    "timezone": "Asia/Karachi",
+    "headline": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+    "seendate": "2026-12-26T15:46:05.000Z",
     "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-        "seendate": "2026-12-26T07:22:36.000Z",
+        "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+        "seendate": "2026-12-26T15:46:05.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -470,9 +607,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-        "seendate": "2026-12-26T07:22:36.000Z",
+        "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+        "seendate": "2026-12-26T15:46:05.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -480,9 +617,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-        "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-        "seendate": "2026-12-23T20:25:24.000Z",
+        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+        "seendate": "2026-12-26T10:54:18.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -490,14 +627,88 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-        "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-        "seendate": "2026-12-23T20:25:24.000Z",
+        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+        "seendate": "2026-12-26T10:54:18.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Riyadh",
+    "name": "Riyadh",
+    "country": "SA",
+    "lat": 24.69,
+    "lon": 46.72,
+    "timezone": "Asia/Riyadh",
+    "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+    "seendate": "2026-12-26T17:54:47.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+        "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+        "seendate": "2026-12-26T17:54:47.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+        "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+        "seendate": "2026-12-26T17:54:47.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Jerusalem",
+    "name": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lon": 35.23,
+    "timezone": "Asia/Jerusalem",
+    "headline": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+    "seendate": "2026-12-26T15:05:29.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+        "seendate": "2026-12-26T15:05:29.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+        "seendate": "2026-12-26T15:05:29.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
@@ -547,7 +758,7 @@
     "timezone": "Europe/Moscow",
     "headline": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
     "headlineUrl": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-    "seendate": "2026-12-26T14:20:04.000Z",
+    "seendate": "2026-12-26T14:20:05.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
@@ -556,7 +767,7 @@
       {
         "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
         "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-        "seendate": "2026-12-26T14:20:04.000Z",
+        "seendate": "2026-12-26T14:20:05.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -566,44 +777,7 @@
       {
         "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
         "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-        "seendate": "2026-12-26T14:20:04.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Islamabad",
-    "name": "Islamabad",
-    "country": "PK",
-    "lat": 33.68,
-    "lon": 73.04,
-    "timezone": "Asia/Karachi",
-    "headline": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-    "headlineUrl": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-    "seendate": "2026-12-26T10:54:18.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-        "seendate": "2026-12-26T10:54:18.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-        "seendate": "2026-12-26T10:54:18.000Z",
+        "seendate": "2026-12-26T14:20:05.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
