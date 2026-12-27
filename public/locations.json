@@ -1,5 +1,142 @@
 [
   {
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+    "seendate": "2026-12-27T03:11:59.000Z",
+    "articleCount": 12,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+        "seendate": "2026-12-27T03:11:59.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+        "seendate": "2026-12-27T03:11:59.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+        "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+        "seendate": "2026-12-27T01:53:44.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+        "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+        "seendate": "2026-12-27T01:53:44.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+        "seendate": "2026-12-27T00:00:00.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+        "seendate": "2026-12-27T00:00:00.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T23:03:13.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T23:03:13.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T23:03:13.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T23:03:13.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T23:03:13.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-26T23:03:13.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
     "id": "Gaza",
     "name": "Gaza",
     "country": "PS",
@@ -127,210 +264,6 @@
     ]
   },
   {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-26T23:03:13.000Z",
-    "articleCount": 10,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-26T23:03:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-26T23:03:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-26T23:03:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-26T23:03:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-26T23:03:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-26T23:03:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Hezbollah supporters block Beirut airport road as protests resume",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-        "seendate": "2026-12-26T15:42:01.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Hezbollah supporters block Beirut airport road as protests resume",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-        "seendate": "2026-12-26T15:42:01.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-        "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-        "seendate": "2026-12-23T20:25:24.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-        "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-        "seendate": "2026-12-23T20:25:24.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-    "seendate": "2026-12-26T18:44:12.000Z",
-    "articleCount": 7,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-        "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-        "seendate": "2026-12-26T18:44:12.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-        "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-        "seendate": "2026-12-26T18:44:12.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "seendate": "2026-12-26T17:51:00.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "seendate": "2026-12-26T17:51:00.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-        "seendate": "2026-12-26T09:09:57.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-        "seendate": "2026-12-26T09:09:57.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-        "seendate": "2026-12-26T09:09:57.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
     "id": "Johannesburg",
     "name": "Johannesburg",
     "country": "ZA",
@@ -402,83 +335,6 @@
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Kinshasa",
-    "name": "Kinshasa",
-    "country": "CD",
-    "lat": -4.32,
-    "lon": 15.31,
-    "timezone": "Africa/Kinshasa",
-    "headline": "DR Congo floods kill at least 115 in Kinshasa",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-24T23:14:26.000Z",
-    "articleCount": 6,
-    "categories": [
-      "natural-disaster"
-    ],
-    "articles": [
-      {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-24T23:14:26.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-24T23:14:26.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-24T23:14:26.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-24T23:14:26.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-24T23:14:26.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-24T23:14:26.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "natural-disaster"
         ],
         "source_category": "climate-watch"
       }
@@ -562,24 +418,24 @@
     ]
   },
   {
-    "id": "Islamabad",
-    "name": "Islamabad",
-    "country": "PK",
-    "lat": 33.68,
-    "lon": 73.04,
-    "timezone": "Asia/Karachi",
-    "headline": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-    "headlineUrl": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-    "seendate": "2026-12-26T22:27:05.000Z",
-    "articleCount": 4,
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+    "headlineUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "seendate": "2026-12-26T17:51:00.000Z",
+    "articleCount": 5,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-        "seendate": "2026-12-26T22:27:05.000Z",
+        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+        "seendate": "2026-12-26T17:51:00.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -587,9 +443,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-        "seendate": "2026-12-26T22:27:05.000Z",
+        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+        "seendate": "2026-12-26T17:51:00.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -597,83 +453,56 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-        "seendate": "2026-12-26T15:46:05.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "seendate": "2026-12-26T09:09:57.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-        "seendate": "2026-12-26T15:46:05.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "seendate": "2026-12-26T09:09:57.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "humanitarian"
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "seendate": "2026-12-26T09:09:57.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
       }
     ]
   },
   {
-    "id": "Riyadh",
-    "name": "Riyadh",
-    "country": "SA",
-    "lat": 24.69,
-    "lon": 46.72,
-    "timezone": "Asia/Riyadh",
-    "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-    "seendate": "2026-12-26T17:54:47.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-        "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-        "seendate": "2026-12-26T17:54:47.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-        "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-        "seendate": "2026-12-26T17:54:47.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Jerusalem",
-    "name": "Jerusalem",
+    "id": "Tel Aviv",
+    "name": "Tel Aviv",
     "country": "IL",
-    "lat": 31.77,
-    "lon": 35.23,
+    "lat": 32.09,
+    "lon": 34.77,
     "timezone": "Asia/Jerusalem",
-    "headline": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-    "seendate": "2026-12-26T15:05:29.000Z",
+    "headline": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+    "seendate": "2026-12-26T23:26:07.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-        "seendate": "2026-12-26T15:05:29.000Z",
+        "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+        "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+        "seendate": "2026-12-26T23:26:07.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -681,9 +510,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-        "seendate": "2026-12-26T15:05:29.000Z",
+        "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+        "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+        "seendate": "2026-12-26T23:26:07.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -721,6 +550,43 @@
         "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
         "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
         "seendate": "2026-12-26T14:20:05.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Islamabad",
+    "name": "Islamabad",
+    "country": "PK",
+    "lat": 33.68,
+    "lon": 73.04,
+    "timezone": "Asia/Karachi",
+    "headline": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+    "headlineUrl": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+    "seendate": "2026-12-26T22:27:05.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+        "seendate": "2026-12-26T22:27:05.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+        "seendate": "2026-12-26T22:27:05.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
