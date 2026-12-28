@@ -1,83 +1,53 @@
 [
   {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Three explosions in Beirut’s southern suburbs",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-    "seendate": "2026-12-28T02:16:37.000Z",
-    "articleCount": 12,
+    "id": "Singapore",
+    "name": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lon": 103.82,
+    "timezone": "Asia/Singapore",
+    "headline": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+    "headlineUrl": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+    "seendate": "2026-12-28T11:48:20.000Z",
+    "articleCount": 9,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Three explosions in Beirut’s southern suburbs",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-        "seendate": "2026-12-28T02:16:37.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+        "seendate": "2026-12-28T11:48:20.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "natural-disaster"
       },
       {
-        "title": "Three explosions in Beirut’s southern suburbs",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-        "seendate": "2026-12-28T02:16:37.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+        "seendate": "2026-12-28T11:48:20.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "humanitarian"
+        "source_category": "climate-watch"
       },
       {
-        "title": "Three blasts rock Lebanon’s Beirut suburbs",
-        "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-        "seendate": "2026-12-28T01:52:16.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+        "seendate": "2026-12-28T11:48:20.000Z",
+        "source_domain": "npr.org",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "culture-wars"
       },
       {
-        "title": "Three blasts rock Lebanon’s Beirut suburbs",
-        "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-        "seendate": "2026-12-28T01:52:16.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-        "seendate": "2026-12-28T00:00:00.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-        "seendate": "2026-12-28T00:00:00.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Beirut flights to resume after street protests stopped air travel",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T09:18:03.000Z",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T03:37:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -85,9 +55,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Beirut flights to resume after street protests stopped air travel",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T09:18:03.000Z",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T03:37:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -95,9 +65,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Beirut flights to resume after street protests stopped air travel",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T09:18:03.000Z",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T03:37:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -105,9 +75,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Beirut flights to resume after street protests stopped air travel",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T09:18:03.000Z",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T03:37:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -115,9 +85,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Beirut flights to resume after street protests stopped air travel",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T09:18:03.000Z",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T03:37:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -125,9 +95,9 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Beirut flights to resume after street protests stopped air travel",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T09:18:03.000Z",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T03:37:58.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -137,24 +107,44 @@
     ]
   },
   {
-    "id": "Singapore",
-    "name": "Singapore",
-    "country": "SG",
-    "lat": 1.35,
-    "lon": 103.82,
-    "timezone": "Asia/Singapore",
-    "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-28T03:37:58.000Z",
+    "id": "Havana",
+    "name": "Havana",
+    "country": "CU",
+    "lat": 23.13,
+    "lon": -82.38,
+    "timezone": "America/Havana",
+    "headline": "Witness in Havana Recounts Moment U.S. Attacked",
+    "headlineUrl": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+    "seendate": "2026-12-28T16:32:19.000Z",
     "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
+        "title": "Witness in Havana Recounts Moment U.S. Attacked",
+        "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+        "seendate": "2026-12-28T16:32:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Witness in Havana Recounts Moment U.S. Attacked",
+        "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+        "seendate": "2026-12-28T16:32:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -162,9 +152,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -172,9 +162,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -182,9 +172,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -192,9 +182,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -202,34 +192,14 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "climate-watch"
-      },
-      {
-        "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-        "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-        "seendate": "2026-12-28T03:36:30.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-        "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-        "seendate": "2026-12-28T03:36:30.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
       }
     ]
   },
@@ -388,83 +358,6 @@
     ]
   },
   {
-    "id": "Tel Aviv",
-    "name": "Tel Aviv",
-    "country": "IL",
-    "lat": 32.09,
-    "lon": 34.77,
-    "timezone": "Asia/Jerusalem",
-    "headline": "Police use stun grenades and water cannon on Tel Aviv protesters",
-    "headlineUrl": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-27T07:58:57.000Z",
-    "articleCount": 6,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T07:58:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T07:58:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T07:58:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T07:58:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T07:58:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T07:58:57.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
     "id": "Nairobi",
     "name": "Nairobi",
     "country": "KE",
@@ -548,18 +441,18 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-    "seendate": "2026-12-27T22:41:07.000Z",
+    "headline": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+    "seendate": "2026-12-28T16:53:12.000Z",
     "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-        "seendate": "2026-12-27T22:41:07.000Z",
+        "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+        "seendate": "2026-12-28T16:53:12.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -567,9 +460,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-        "seendate": "2026-12-27T22:41:07.000Z",
+        "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+        "seendate": "2026-12-28T16:53:12.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -599,37 +492,148 @@
     ]
   },
   {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-    "headlineUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-    "seendate": "2026-12-26T17:51:00.000Z",
+    "id": "Istanbul",
+    "name": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lon": 28.98,
+    "timezone": "Europe/Istanbul",
+    "headline": "Building in Istanbul collapses onto highway during demolition",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+    "seendate": "2026-12-28T17:37:18.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "seendate": "2026-12-26T17:51:00.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Building in Istanbul collapses onto highway during demolition",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+        "seendate": "2026-12-28T17:37:18.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Building in Istanbul collapses onto highway during demolition",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+        "seendate": "2026-12-28T17:37:18.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Jerusalem",
+    "name": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lon": 35.23,
+    "timezone": "Asia/Jerusalem",
+    "headline": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
+    "seendate": "2026-12-28T14:55:28.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
+        "seendate": "2026-12-28T14:55:28.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
+        "seendate": "2026-12-28T14:55:28.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Miami",
+    "name": "Miami",
+    "country": "US",
+    "lat": 25.76,
+    "lon": -80.19,
+    "timezone": "America/New_York",
+    "headline": "Cubans in Miami celebrate US strikes on Cuba",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+    "seendate": "2026-12-28T14:45:39.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Cubans in Miami celebrate US strikes on Cuba",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+        "seendate": "2026-12-28T14:45:39.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Cubans in Miami celebrate US strikes on Cuba",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+        "seendate": "2026-12-28T14:45:39.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Lima",
+    "name": "Lima",
+    "country": "PE",
+    "lat": -12.05,
+    "lon": -77.04,
+    "timezone": "America/Lima",
+    "headline": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+    "headlineUrl": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+    "seendate": "2026-12-28T15:58:43.000Z",
+    "articleCount": 2,
+    "categories": [
+      "climate-watch"
+    ],
+    "articles": [
+      {
+        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+        "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+        "seendate": "2026-12-28T15:58:43.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "climate-watch"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "seendate": "2026-12-26T17:51:00.000Z",
+        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+        "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+        "seendate": "2026-12-28T15:58:43.000Z",
         "source_domain": "nytimes.com",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
         "source_category": "democracy-crisis"
       }
@@ -710,24 +714,24 @@
     ]
   },
   {
-    "id": "London",
-    "name": "London",
-    "country": "GB",
-    "lat": 51.51,
-    "lon": -0.13,
-    "timezone": "Europe/London",
-    "headline": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-    "headlineUrl": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-    "seendate": "2026-12-26T08:11:54.000Z",
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+    "headlineUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "seendate": "2026-12-26T17:51:00.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-        "seendate": "2026-12-26T08:11:54.000Z",
+        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+        "seendate": "2026-12-26T17:51:00.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -735,49 +739,12 @@
         "source_category": "political-repression"
       },
       {
-        "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-        "seendate": "2026-12-26T08:11:54.000Z",
+        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+        "seendate": "2026-12-26T17:51:00.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "The Big Climate Stories You May Have Missed",
-    "headlineUrl": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-    "seendate": "2026-12-24T17:27:07.000Z",
-    "articleCount": 2,
-    "categories": [
-      "climate-watch"
-    ],
-    "articles": [
-      {
-        "title": "The Big Climate Stories You May Have Missed",
-        "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-        "seendate": "2026-12-24T17:27:07.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "The Big Climate Stories You May Have Missed",
-        "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-        "seendate": "2026-12-24T17:27:07.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
         ],
         "source_category": "democracy-crisis"
       }
