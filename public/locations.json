@@ -6,18 +6,18 @@
     "lat": 23.13,
     "lon": -82.38,
     "timezone": "America/Havana",
-    "headline": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
-    "headlineUrl": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-    "seendate": "2026-12-29T00:00:00.000Z",
-    "articleCount": 10,
+    "headline": "Thousands march in Havana to condemn US military strikes",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+    "seendate": "2026-12-29T05:22:18.000Z",
+    "articleCount": 12,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-        "seendate": "2026-12-29T00:00:00.000Z",
+        "title": "Thousands march in Havana to condemn US military strikes",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+        "seendate": "2026-12-29T05:22:18.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -25,14 +25,34 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-        "seendate": "2026-12-29T00:00:00.000Z",
+        "title": "Thousands march in Havana to condemn US military strikes",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+        "seendate": "2026-12-29T05:22:18.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
+      },
+      {
+        "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+        "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+        "seendate": "2026-12-29T03:03:12.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+        "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+        "seendate": "2026-12-29T03:03:12.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
       },
       {
         "title": "Witness in Havana Recounts Moment U.S. Attacked",
@@ -117,109 +137,79 @@
     ]
   },
   {
-    "id": "Singapore",
-    "name": "Singapore",
-    "country": "SG",
-    "lat": 1.35,
-    "lon": 103.82,
-    "timezone": "Asia/Singapore",
-    "headline": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-    "headlineUrl": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-    "seendate": "2026-12-28T11:48:20.000Z",
-    "articleCount": 9,
+    "id": "Lima",
+    "name": "Lima",
+    "country": "PE",
+    "lat": -12.05,
+    "lon": -77.04,
+    "timezone": "America/Lima",
+    "headline": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+    "headlineUrl": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+    "seendate": "2026-12-29T10:01:20.000Z",
+    "articleCount": 6,
     "categories": [
-      "armed-conflict"
+      "climate-watch"
     ],
     "articles": [
       {
-        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-        "seendate": "2026-12-28T11:48:20.000Z",
-        "source_domain": "npr.org",
+        "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+        "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+        "seendate": "2026-12-29T10:01:20.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-        "seendate": "2026-12-28T11:48:20.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-        "seendate": "2026-12-28T11:48:20.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      },
-      {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+        "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+        "seendate": "2026-12-29T10:01:20.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T03:37:58.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+        "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+        "seendate": "2026-12-29T06:25:22.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
-          "armed-conflict"
+          "climate-watch"
         ],
-        "source_category": "climate-watch"
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+        "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+        "seendate": "2026-12-29T06:25:22.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+        "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+        "seendate": "2026-12-28T22:15:01.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+        "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+        "seendate": "2026-12-28T22:15:01.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "climate-watch"
+        ],
+        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -301,79 +291,39 @@
     ]
   },
   {
-    "id": "Riyadh",
-    "name": "Riyadh",
-    "country": "SA",
-    "lat": 24.69,
-    "lon": 46.72,
-    "timezone": "Asia/Riyadh",
-    "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-27T12:01:12.000Z",
-    "articleCount": 6,
+    "id": "Miami",
+    "name": "Miami",
+    "country": "US",
+    "lat": 25.76,
+    "lon": -80.19,
+    "timezone": "America/New_York",
+    "headline": "In Miami, US strikes on Cuba draw mixed emotions",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+    "seendate": "2026-12-29T11:36:38.000Z",
+    "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T12:01:12.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "In Miami, US strikes on Cuba draw mixed emotions",
+        "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+        "seendate": "2026-12-29T11:36:38.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T12:01:12.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "In Miami, US strikes on Cuba draw mixed emotions",
+        "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+        "seendate": "2026-12-29T11:36:38.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
-      },
-      {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T12:01:12.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T12:01:12.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T12:01:12.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T12:01:12.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
       }
     ]
   },
@@ -384,18 +334,55 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Morocco’s Israel ties face public opposition over Gaza war",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-    "seendate": "2026-12-29T00:11:14.000Z",
-    "articleCount": 4,
+    "headline": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+    "seendate": "2026-12-29T10:59:24.000Z",
+    "articleCount": 2,
+    "categories": [
+      "natural-disaster"
+    ],
+    "articles": [
+      {
+        "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+        "seendate": "2026-12-29T10:59:24.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+        "seendate": "2026-12-29T10:59:24.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Manipur",
+    "name": "Manipur",
+    "country": "IN",
+    "lat": 24.66,
+    "lon": 93.91,
+    "timezone": "Asia/Kolkata",
+    "headline": "Seven killed as ethnic violence flares in India’s Manipur",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+    "seendate": "2026-12-29T09:17:09.000Z",
+    "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Morocco’s Israel ties face public opposition over Gaza war",
-        "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-        "seendate": "2026-12-29T00:11:14.000Z",
+        "title": "Seven killed as ethnic violence flares in India’s Manipur",
+        "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+        "seendate": "2026-12-29T09:17:09.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -403,29 +390,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Morocco’s Israel ties face public opposition over Gaza war",
-        "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-        "seendate": "2026-12-29T00:11:14.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-        "seendate": "2026-12-28T21:59:32.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-        "seendate": "2026-12-28T21:59:32.000Z",
+        "title": "Seven killed as ethnic violence flares in India’s Manipur",
+        "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+        "seendate": "2026-12-29T09:17:09.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -435,39 +402,39 @@
     ]
   },
   {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-    "headlineUrl": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-    "seendate": "2026-12-28T22:15:01.000Z",
+    "id": "Sanaa",
+    "name": "Sanaa",
+    "country": "YE",
+    "lat": 15.36,
+    "lon": 48.22,
+    "timezone": "Asia/Aden",
+    "headline": "Children in Yemen’s Sanaa live in fear of going to school",
+    "headlineUrl": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+    "seendate": "2026-12-29T07:42:50.000Z",
     "articleCount": 2,
     "categories": [
-      "climate-watch"
+      "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-        "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-        "seendate": "2026-12-28T22:15:01.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Children in Yemen’s Sanaa live in fear of going to school",
+        "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+        "seendate": "2026-12-29T07:42:50.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
-          "climate-watch"
+          "armed-conflict"
         ],
-        "source_category": "political-repression"
+        "source_category": "armed-conflict"
       },
       {
-        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-        "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-        "seendate": "2026-12-28T22:15:01.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Children in Yemen’s Sanaa live in fear of going to school",
+        "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+        "seendate": "2026-12-29T07:42:50.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
-          "climate-watch"
+          "armed-conflict"
         ],
-        "source_category": "democracy-crisis"
+        "source_category": "humanitarian"
       }
     ]
   }
