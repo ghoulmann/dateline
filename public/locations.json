@@ -1,5 +1,122 @@
 [
   {
+    "id": "Havana",
+    "name": "Havana",
+    "country": "CU",
+    "lat": 23.13,
+    "lon": -82.38,
+    "timezone": "America/Havana",
+    "headline": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+    "headlineUrl": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+    "seendate": "2026-12-29T00:00:00.000Z",
+    "articleCount": 10,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+        "seendate": "2026-12-29T00:00:00.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+        "seendate": "2026-12-29T00:00:00.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Witness in Havana Recounts Moment U.S. Attacked",
+        "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+        "seendate": "2026-12-28T16:32:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Witness in Havana Recounts Moment U.S. Attacked",
+        "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+        "seendate": "2026-12-28T16:32:19.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-28T12:07:00.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
     "id": "Singapore",
     "name": "Singapore",
     "country": "SG",
@@ -98,103 +215,6 @@
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
         "seendate": "2026-12-28T03:37:58.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Havana",
-    "name": "Havana",
-    "country": "CU",
-    "lat": 23.13,
-    "lon": -82.38,
-    "timezone": "America/Havana",
-    "headline": "Witness in Havana Recounts Moment U.S. Attacked",
-    "headlineUrl": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-    "seendate": "2026-12-28T16:32:19.000Z",
-    "articleCount": 8,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Witness in Havana Recounts Moment U.S. Attacked",
-        "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-        "seendate": "2026-12-28T16:32:19.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Witness in Havana Recounts Moment U.S. Attacked",
-        "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-        "seendate": "2026-12-28T16:32:19.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T12:07:00.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T12:07:00.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T12:07:00.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T12:07:00.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T12:07:00.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-        "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-28T12:07:00.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -358,101 +378,24 @@
     ]
   },
   {
-    "id": "Nairobi",
-    "name": "Nairobi",
-    "country": "KE",
-    "lat": -1.29,
-    "lon": 36.82,
-    "timezone": "Africa/Nairobi",
-    "headline": "The Nairobi roundabout home to 50 churches",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-25T00:09:13.000Z",
-    "articleCount": 6,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "The Nairobi roundabout home to 50 churches",
-        "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-25T00:09:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "The Nairobi roundabout home to 50 churches",
-        "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-25T00:09:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "The Nairobi roundabout home to 50 churches",
-        "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-25T00:09:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "The Nairobi roundabout home to 50 churches",
-        "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-25T00:09:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "The Nairobi roundabout home to 50 churches",
-        "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-25T00:09:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "The Nairobi roundabout home to 50 churches",
-        "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-25T00:09:13.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
     "id": "Gaza",
     "name": "Gaza",
     "country": "PS",
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "A happy memory turned into an obituary: The wedding photos of Gaza",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-    "seendate": "2026-12-28T16:53:12.000Z",
+    "headline": "Morocco’s Israel ties face public opposition over Gaza war",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+    "seendate": "2026-12-29T00:11:14.000Z",
     "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-        "seendate": "2026-12-28T16:53:12.000Z",
+        "title": "Morocco’s Israel ties face public opposition over Gaza war",
+        "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+        "seendate": "2026-12-29T00:11:14.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -460,9 +403,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-        "seendate": "2026-12-28T16:53:12.000Z",
+        "title": "Morocco’s Israel ties face public opposition over Gaza war",
+        "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+        "seendate": "2026-12-29T00:11:14.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -470,46 +413,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-        "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-        "seendate": "2026-12-26T15:33:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-        "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-        "seendate": "2026-12-26T15:33:20.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Istanbul",
-    "name": "Istanbul",
-    "country": "TR",
-    "lat": 41.01,
-    "lon": 28.98,
-    "timezone": "Europe/Istanbul",
-    "headline": "Building in Istanbul collapses onto highway during demolition",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-    "seendate": "2026-12-28T17:37:18.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Building in Istanbul collapses onto highway during demolition",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-        "seendate": "2026-12-28T17:37:18.000Z",
+        "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+        "seendate": "2026-12-28T21:59:32.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -517,83 +423,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Building in Istanbul collapses onto highway during demolition",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-        "seendate": "2026-12-28T17:37:18.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Jerusalem",
-    "name": "Jerusalem",
-    "country": "IL",
-    "lat": 31.77,
-    "lon": 35.23,
-    "timezone": "Asia/Jerusalem",
-    "headline": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-    "seendate": "2026-12-28T14:55:28.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-        "seendate": "2026-12-28T14:55:28.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-        "seendate": "2026-12-28T14:55:28.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Miami",
-    "name": "Miami",
-    "country": "US",
-    "lat": 25.76,
-    "lon": -80.19,
-    "timezone": "America/New_York",
-    "headline": "Cubans in Miami celebrate US strikes on Cuba",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-    "seendate": "2026-12-28T14:45:39.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Cubans in Miami celebrate US strikes on Cuba",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-        "seendate": "2026-12-28T14:45:39.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Cubans in Miami celebrate US strikes on Cuba",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-        "seendate": "2026-12-28T14:45:39.000Z",
+        "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+        "seendate": "2026-12-28T21:59:32.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -611,7 +443,7 @@
     "timezone": "America/Lima",
     "headline": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
     "headlineUrl": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-    "seendate": "2026-12-28T15:58:43.000Z",
+    "seendate": "2026-12-28T22:15:01.000Z",
     "articleCount": 2,
     "categories": [
       "climate-watch"
@@ -620,7 +452,7 @@
       {
         "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
         "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-        "seendate": "2026-12-28T15:58:43.000Z",
+        "seendate": "2026-12-28T22:15:01.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "climate-watch"
@@ -630,121 +462,10 @@
       {
         "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
         "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-        "seendate": "2026-12-28T15:58:43.000Z",
+        "seendate": "2026-12-28T22:15:01.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "climate-watch"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Islamabad",
-    "name": "Islamabad",
-    "country": "PK",
-    "lat": 33.68,
-    "lon": 73.04,
-    "timezone": "Asia/Karachi",
-    "headline": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-    "headlineUrl": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-    "seendate": "2026-12-26T22:27:05.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-        "seendate": "2026-12-26T22:27:05.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-        "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-        "seendate": "2026-12-26T22:27:05.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Moscow",
-    "name": "Moscow",
-    "country": "RU",
-    "lat": 55.75,
-    "lon": 37.62,
-    "timezone": "Europe/Moscow",
-    "headline": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-    "headlineUrl": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-    "seendate": "2026-12-26T14:20:05.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-        "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-        "seendate": "2026-12-26T14:20:05.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-        "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-        "seendate": "2026-12-26T14:20:05.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-    "headlineUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-    "seendate": "2026-12-26T17:51:00.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "seendate": "2026-12-26T17:51:00.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "seendate": "2026-12-26T17:51:00.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
         ],
         "source_category": "democracy-crisis"
       }
