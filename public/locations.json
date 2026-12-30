@@ -1,23 +1,23 @@
 [
   {
-    "id": "Havana",
-    "name": "Havana",
-    "country": "CU",
-    "lat": 23.13,
-    "lon": -82.38,
-    "timezone": "America/Havana",
-    "headline": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-    "headlineUrl": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-    "seendate": "2026-12-30T05:12:18.000Z",
-    "articleCount": 17,
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+    "headlineUrl": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+    "seendate": "2026-12-30T15:52:13.000Z",
+    "articleCount": 10,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-        "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-        "seendate": "2026-12-30T05:12:18.000Z",
+        "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+        "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+        "seendate": "2026-12-30T15:52:13.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -25,9 +25,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-        "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-        "seendate": "2026-12-30T05:12:18.000Z",
+        "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+        "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+        "seendate": "2026-12-30T15:52:13.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -35,9 +35,9 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-        "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-        "seendate": "2026-12-29T21:44:57.000Z",
+        "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+        "seendate": "2026-12-30T15:31:35.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -45,9 +45,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-        "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-        "seendate": "2026-12-29T21:44:57.000Z",
+        "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+        "seendate": "2026-12-30T15:31:35.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -55,35 +55,82 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Life goes on in Havana the day after",
-        "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-        "seendate": "2026-12-29T21:41:24.000Z",
-        "source_domain": "npr.org",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "natural-disaster"
       },
       {
-        "title": "Life goes on in Havana the day after",
-        "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-        "seendate": "2026-12-29T21:41:24.000Z",
-        "source_domain": "npr.org",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "climate-watch"
-      },
-      {
-        "title": "Life goes on in Havana the day after",
-        "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-        "seendate": "2026-12-29T21:41:24.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      },
+      }
+    ]
+  },
+  {
+    "id": "Havana",
+    "name": "Havana",
+    "country": "CU",
+    "lat": 23.13,
+    "lon": -82.38,
+    "timezone": "America/Havana",
+    "headline": "Witness in Havana Recounts Moment U.S. Attacked",
+    "headlineUrl": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+    "seendate": "2026-12-29T15:58:15.000Z",
+    "articleCount": 10,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
       {
         "title": "Witness in Havana Recounts Moment U.S. Attacked",
         "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
@@ -187,24 +234,101 @@
     ]
   },
   {
-    "id": "Seoul",
-    "name": "Seoul",
-    "country": "KR",
-    "lat": 37.57,
-    "lon": 126.98,
-    "timezone": "Asia/Seoul",
-    "headline": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-    "seendate": "2026-12-30T04:59:25.000Z",
+    "id": "Singapore",
+    "name": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lon": 103.82,
+    "timezone": "Asia/Singapore",
+    "headline": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-30T05:02:01.000Z",
+    "articleCount": 6,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T05:02:01.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T05:02:01.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T05:02:01.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T05:02:01.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T05:02:01.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T05:02:01.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "Train crashes into SUV stuck on railway tracks in New York",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+    "seendate": "2026-12-30T13:13:07.000Z",
     "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-        "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-        "seendate": "2026-12-30T04:59:25.000Z",
+        "title": "Train crashes into SUV stuck on railway tracks in New York",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+        "seendate": "2026-12-30T13:13:07.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -212,9 +336,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-        "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-        "seendate": "2026-12-30T04:59:25.000Z",
+        "title": "Train crashes into SUV stuck on railway tracks in New York",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+        "seendate": "2026-12-30T13:13:07.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -222,24 +346,24 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-        "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-        "seendate": "2026-12-29T23:42:03.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+        "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+        "seendate": "2026-12-29T20:01:57.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "armed-conflict"
+        "source_category": "political-repression"
       },
       {
-        "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-        "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-        "seendate": "2026-12-29T23:42:03.000Z",
-        "source_domain": "aljazeera.com",
+        "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+        "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+        "seendate": "2026-12-29T20:01:57.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "humanitarian"
+        "source_category": "democracy-crisis"
       }
     ]
   },
@@ -301,108 +425,24 @@
     ]
   },
   {
-    "id": "Miami",
-    "name": "Miami",
-    "country": "US",
-    "lat": 25.76,
-    "lon": -80.19,
-    "timezone": "America/New_York",
-    "headline": "UN Condemns U.S. Strikes while Miami cheers",
-    "headlineUrl": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-    "seendate": "2026-12-29T22:11:00.000Z",
-    "articleCount": 3,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "UN Condemns U.S. Strikes while Miami cheers",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-        "seendate": "2026-12-29T22:11:00.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "UN Condemns U.S. Strikes while Miami cheers",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-        "seendate": "2026-12-29T22:11:00.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
-        "title": "UN Condemns U.S. Strikes while Miami cheers",
-        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-        "seendate": "2026-12-29T22:11:00.000Z",
-        "source_domain": "npr.org",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
-      }
-    ]
-  },
-  {
-    "id": "Tehran",
-    "name": "Tehran",
-    "country": "IR",
-    "lat": 35.69,
-    "lon": 51.39,
-    "timezone": "Asia/Tehran",
-    "headline": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-    "headlineUrl": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-    "seendate": "2026-12-30T00:00:00.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-        "seendate": "2026-12-30T00:00:00.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-        "seendate": "2026-12-30T00:00:00.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
     "id": "Beirut",
     "name": "Beirut",
     "country": "LB",
     "lat": 33.89,
     "lon": 35.5,
     "timezone": "Asia/Beirut",
-    "headline": "Hezbollah supporters block Beirut roads over push to disarm group",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-    "seendate": "2026-12-29T21:39:58.000Z",
+    "headline": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+    "seendate": "2026-12-30T12:18:53.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-        "seendate": "2026-12-29T21:39:58.000Z",
+        "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+        "seendate": "2026-12-30T12:18:53.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -410,9 +450,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-        "seendate": "2026-12-29T21:39:58.000Z",
+        "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+        "seendate": "2026-12-30T12:18:53.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -422,39 +462,113 @@
     ]
   },
   {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-    "headlineUrl": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-    "seendate": "2026-12-29T20:01:57.000Z",
+    "id": "Mogadishu",
+    "name": "Mogadishu",
+    "country": "SO",
+    "lat": 2.05,
+    "lon": 45.34,
+    "timezone": "Africa/Mogadishu",
+    "headline": "Fan violence halts football game in Mogadishu",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+    "seendate": "2026-12-30T11:33:35.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-        "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-        "seendate": "2026-12-29T20:01:57.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Fan violence halts football game in Mogadishu",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+        "seendate": "2026-12-30T11:33:35.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "political-repression"
+        "source_category": "armed-conflict"
       },
       {
-        "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-        "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-        "seendate": "2026-12-29T20:01:57.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Fan violence halts football game in Mogadishu",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+        "seendate": "2026-12-30T11:33:35.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "democracy-crisis"
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Amsterdam",
+    "name": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lon": 4.9,
+    "timezone": "Europe/Amsterdam",
+    "headline": "Amsterdam protesters condemn US military strikes on Cuba",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+    "seendate": "2026-12-30T10:15:46.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Amsterdam protesters condemn US military strikes on Cuba",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+        "seendate": "2026-12-30T10:15:46.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Amsterdam protesters condemn US military strikes on Cuba",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+        "seendate": "2026-12-30T10:15:46.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+    "seendate": "2026-12-30T09:16:55.000Z",
+    "articleCount": 2,
+    "categories": [
+      "natural-disaster"
+    ],
+    "articles": [
+      {
+        "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+        "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+        "seendate": "2026-12-30T09:16:55.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+        "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+        "seendate": "2026-12-30T09:16:55.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "natural-disaster"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
