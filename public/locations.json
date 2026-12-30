@@ -8,7 +8,7 @@
     "timezone": "Europe/Kyiv",
     "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
     "headlineUrl": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-    "seendate": "2026-12-30T15:52:13.000Z",
+    "seendate": "2026-12-30T21:07:09.000Z",
     "articleCount": 10,
     "categories": [
       "armed-conflict"
@@ -17,7 +17,7 @@
       {
         "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
         "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-        "seendate": "2026-12-30T15:52:13.000Z",
+        "seendate": "2026-12-30T21:07:09.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -27,7 +27,7 @@
       {
         "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
         "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-        "seendate": "2026-12-30T15:52:13.000Z",
+        "seendate": "2026-12-30T21:07:09.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -123,34 +123,14 @@
     "lat": 23.13,
     "lon": -82.38,
     "timezone": "America/Havana",
-    "headline": "Witness in Havana Recounts Moment U.S. Attacked",
-    "headlineUrl": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-    "seendate": "2026-12-29T15:58:15.000Z",
-    "articleCount": 10,
+    "headline": "US strike on Havana in maps and images",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-29T13:34:52.000Z",
+    "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
-      {
-        "title": "Witness in Havana Recounts Moment U.S. Attacked",
-        "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-        "seendate": "2026-12-29T15:58:15.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Witness in Havana Recounts Moment U.S. Attacked",
-        "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-        "seendate": "2026-12-29T15:58:15.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
       {
         "title": "US strike on Havana in maps and images",
         "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss",
@@ -234,79 +214,113 @@
     ]
   },
   {
-    "id": "Singapore",
-    "name": "Singapore",
-    "country": "SG",
-    "lat": 1.35,
-    "lon": 103.82,
-    "timezone": "Asia/Singapore",
-    "headline": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-30T05:02:01.000Z",
-    "articleCount": 6,
+    "id": "Tripoli",
+    "name": "Tripoli",
+    "country": "LY",
+    "lat": 32.9,
+    "lon": 13.18,
+    "timezone": "Africa/Tripoli",
+    "headline": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+    "seendate": "2026-12-30T20:40:36.000Z",
+    "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T05:02:01.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+        "seendate": "2026-12-30T20:40:36.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "armed-conflict"
       },
       {
-        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T05:02:01.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+        "seendate": "2026-12-30T20:40:36.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "humanitarian"
-      },
+      }
+    ]
+  },
+  {
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+    "seendate": "2026-12-30T19:32:35.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
       {
-        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T05:02:01.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+        "seendate": "2026-12-30T19:32:35.000Z",
+        "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
         ],
-        "source_category": "natural-disaster"
+        "source_category": "armed-conflict"
       },
       {
-        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T05:02:01.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+        "seendate": "2026-12-30T19:32:35.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Tel Aviv",
+    "name": "Tel Aviv",
+    "country": "IL",
+    "lat": 32.09,
+    "lon": 34.77,
+    "timezone": "Asia/Jerusalem",
+    "headline": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+    "headlineUrl": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+    "seendate": "2026-12-30T20:05:08.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+        "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+        "seendate": "2026-12-30T20:05:08.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T05:02:01.000Z",
-        "source_domain": "bbc.co.uk",
+        "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+        "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+        "seendate": "2026-12-30T20:05:08.000Z",
+        "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T05:02:01.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
       }
     ]
   },
@@ -317,34 +331,14 @@
     "lat": 40.71,
     "lon": -74.01,
     "timezone": "America/New_York",
-    "headline": "Train crashes into SUV stuck on railway tracks in New York",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
-    "seendate": "2026-12-30T13:13:07.000Z",
-    "articleCount": 4,
+    "headline": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+    "headlineUrl": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+    "seendate": "2026-12-29T20:01:57.000Z",
+    "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
-      {
-        "title": "Train crashes into SUV stuck on railway tracks in New York",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
-        "seendate": "2026-12-30T13:13:07.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Train crashes into SUV stuck on railway tracks in New York",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
-        "seendate": "2026-12-30T13:13:07.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
       {
         "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
         "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
@@ -377,7 +371,7 @@
     "headline": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
     "headlineUrl": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
     "seendate": "2026-12-29T13:35:23.000Z",
-    "articleCount": 4,
+    "articleCount": 2,
     "categories": [
       "climate-watch"
     ],
@@ -401,174 +395,6 @@
           "climate-watch"
         ],
         "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-        "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-        "seendate": "2026-12-28T22:15:01.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-        "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-        "seendate": "2026-12-28T22:15:01.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Beirut",
-    "name": "Beirut",
-    "country": "LB",
-    "lat": 33.89,
-    "lon": 35.5,
-    "timezone": "Asia/Beirut",
-    "headline": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-    "seendate": "2026-12-30T12:18:53.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-        "seendate": "2026-12-30T12:18:53.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-        "seendate": "2026-12-30T12:18:53.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Mogadishu",
-    "name": "Mogadishu",
-    "country": "SO",
-    "lat": 2.05,
-    "lon": 45.34,
-    "timezone": "Africa/Mogadishu",
-    "headline": "Fan violence halts football game in Mogadishu",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
-    "seendate": "2026-12-30T11:33:35.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Fan violence halts football game in Mogadishu",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
-        "seendate": "2026-12-30T11:33:35.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Fan violence halts football game in Mogadishu",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
-        "seendate": "2026-12-30T11:33:35.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Amsterdam",
-    "name": "Amsterdam",
-    "country": "NL",
-    "lat": 52.37,
-    "lon": 4.9,
-    "timezone": "Europe/Amsterdam",
-    "headline": "Amsterdam protesters condemn US military strikes on Cuba",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-    "seendate": "2026-12-30T10:15:46.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Amsterdam protesters condemn US military strikes on Cuba",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-        "seendate": "2026-12-30T10:15:46.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Amsterdam protesters condemn US military strikes on Cuba",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-        "seendate": "2026-12-30T10:15:46.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-    "seendate": "2026-12-30T09:16:55.000Z",
-    "articleCount": 2,
-    "categories": [
-      "natural-disaster"
-    ],
-    "articles": [
-      {
-        "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-        "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-        "seendate": "2026-12-30T09:16:55.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-        "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-        "seendate": "2026-12-30T09:16:55.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "natural-disaster"
-        ],
-        "source_category": "humanitarian"
       }
     ]
   },
