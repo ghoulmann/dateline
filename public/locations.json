@@ -6,14 +6,34 @@
     "lat": 23.13,
     "lon": -82.38,
     "timezone": "America/Havana",
-    "headline": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-    "headlineUrl": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-    "seendate": "2026-12-29T21:44:57.000Z",
-    "articleCount": 15,
+    "headline": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+    "headlineUrl": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+    "seendate": "2026-12-30T05:12:18.000Z",
+    "articleCount": 17,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
+      {
+        "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+        "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+        "seendate": "2026-12-30T05:12:18.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+        "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+        "seendate": "2026-12-30T05:12:18.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
       {
         "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
         "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
@@ -167,101 +187,24 @@
     ]
   },
   {
-    "id": "Paris",
-    "name": "Paris",
-    "country": "FR",
-    "lat": 48.86,
-    "lon": 2.35,
-    "timezone": "Europe/Paris",
-    "headline": "Historic Paris BHV department store closes after 170 years",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-27T16:09:39.000Z",
-    "articleCount": 6,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Historic Paris BHV department store closes after 170 years",
-        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T16:09:39.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Historic Paris BHV department store closes after 170 years",
-        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T16:09:39.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Historic Paris BHV department store closes after 170 years",
-        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T16:09:39.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Historic Paris BHV department store closes after 170 years",
-        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T16:09:39.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Historic Paris BHV department store closes after 170 years",
-        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T16:09:39.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Historic Paris BHV department store closes after 170 years",
-        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-27T16:09:39.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      }
-    ]
-  },
-  {
-    "id": "Gaza",
-    "name": "Gaza",
-    "country": "PS",
-    "lat": 31.5,
-    "lon": 34.47,
-    "timezone": "Asia/Gaza",
-    "headline": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-    "seendate": "2026-12-29T16:39:01.000Z",
+    "id": "Seoul",
+    "name": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lon": 126.98,
+    "timezone": "Asia/Seoul",
+    "headline": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+    "seendate": "2026-12-30T04:59:25.000Z",
     "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-29T16:39:01.000Z",
+        "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+        "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+        "seendate": "2026-12-30T04:59:25.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -269,9 +212,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-        "seendate": "2026-12-29T16:39:01.000Z",
+        "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+        "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+        "seendate": "2026-12-30T04:59:25.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -279,9 +222,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-        "seendate": "2026-12-29T15:50:54.000Z",
+        "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+        "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+        "seendate": "2026-12-29T23:42:03.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -289,9 +232,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-        "seendate": "2026-12-29T15:50:54.000Z",
+        "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+        "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+        "seendate": "2026-12-29T23:42:03.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -354,6 +297,90 @@
           "climate-watch"
         ],
         "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Miami",
+    "name": "Miami",
+    "country": "US",
+    "lat": 25.76,
+    "lon": -80.19,
+    "timezone": "America/New_York",
+    "headline": "UN Condemns U.S. Strikes while Miami cheers",
+    "headlineUrl": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+    "seendate": "2026-12-29T22:11:00.000Z",
+    "articleCount": 3,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "UN Condemns U.S. Strikes while Miami cheers",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+        "seendate": "2026-12-29T22:11:00.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "UN Condemns U.S. Strikes while Miami cheers",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+        "seendate": "2026-12-29T22:11:00.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "UN Condemns U.S. Strikes while Miami cheers",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+        "seendate": "2026-12-29T22:11:00.000Z",
+        "source_domain": "npr.org",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "culture-wars"
+      }
+    ]
+  },
+  {
+    "id": "Tehran",
+    "name": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lon": 51.39,
+    "timezone": "Asia/Tehran",
+    "headline": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+    "headlineUrl": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "seendate": "2026-12-30T00:00:00.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+        "seendate": "2026-12-30T00:00:00.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+        "seendate": "2026-12-30T00:00:00.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
