@@ -1,5 +1,142 @@
 [
   {
+    "id": "Havana",
+    "name": "Havana",
+    "country": "CU",
+    "lat": 23.13,
+    "lon": -82.38,
+    "timezone": "America/Havana",
+    "headline": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+    "headlineUrl": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+    "seendate": "2026-12-31T13:19:06.000Z",
+    "articleCount": 12,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+        "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+        "seendate": "2026-12-31T13:19:06.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+        "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+        "seendate": "2026-12-31T13:19:06.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-31T08:35:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-31T08:35:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-31T08:35:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-31T08:35:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-31T08:35:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-31T08:35:33.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+        "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+        "seendate": "2026-12-31T05:01:20.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+        "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+        "seendate": "2026-12-31T05:01:20.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+        "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+        "seendate": "2026-12-29T03:03:12.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+        "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+        "seendate": "2026-12-29T03:03:12.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
     "id": "Kyiv",
     "name": "Kyiv",
     "country": "UA",
@@ -97,24 +234,24 @@
     ]
   },
   {
-    "id": "Havana",
-    "name": "Havana",
-    "country": "CU",
-    "lat": 23.13,
-    "lon": -82.38,
-    "timezone": "America/Havana",
-    "headline": "How are Cubans reacting to the US attack on Havana?",
-    "headlineUrl": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-    "seendate": "2026-12-30T22:42:02.000Z",
+    "id": "Tehran",
+    "name": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lon": 51.39,
+    "timezone": "Asia/Tehran",
+    "headline": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+    "headlineUrl": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+    "seendate": "2026-12-31T12:12:55.000Z",
     "articleCount": 4,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "How are Cubans reacting to the US attack on Havana?",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-        "seendate": "2026-12-30T22:42:02.000Z",
+        "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+        "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+        "seendate": "2026-12-31T12:12:55.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -122,9 +259,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "How are Cubans reacting to the US attack on Havana?",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-        "seendate": "2026-12-30T22:42:02.000Z",
+        "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+        "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+        "seendate": "2026-12-31T12:12:55.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -132,9 +269,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
-        "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
-        "seendate": "2026-12-29T03:03:12.000Z",
+        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+        "seendate": "2026-12-31T11:01:54.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -142,9 +279,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
-        "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
-        "seendate": "2026-12-29T03:03:12.000Z",
+        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+        "seendate": "2026-12-31T11:01:54.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -154,24 +291,24 @@
     ]
   },
   {
-    "id": "Hong Kong",
-    "name": "Hong Kong",
-    "country": "HK",
-    "lat": 22.3,
-    "lon": 114.18,
-    "timezone": "Asia/Hong_Kong",
-    "headline": "Hong Kong lights up skies with its largest-ever drone show",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-    "seendate": "2026-12-31T00:00:45.000Z",
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+    "headlineUrl": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+    "seendate": "2026-12-31T12:29:02.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Hong Kong lights up skies with its largest-ever drone show",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-        "seendate": "2026-12-31T00:00:45.000Z",
+        "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+        "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+        "seendate": "2026-12-31T12:29:02.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -179,9 +316,46 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Hong Kong lights up skies with its largest-ever drone show",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-        "seendate": "2026-12-31T00:00:45.000Z",
+        "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+        "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+        "seendate": "2026-12-31T12:29:02.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Istanbul",
+    "name": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lon": 28.98,
+    "timezone": "Europe/Istanbul",
+    "headline": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+    "seendate": "2026-12-31T09:56:24.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+        "seendate": "2026-12-31T09:56:24.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+        "seendate": "2026-12-31T09:56:24.000Z",
         "source_domain": "aljazeera.com",
         "categories": [
           "armed-conflict"
@@ -219,43 +393,6 @@
         "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
         "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
         "seendate": "2026-12-30T20:05:08.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Tehran",
-    "name": "Tehran",
-    "country": "IR",
-    "lat": 35.69,
-    "lon": 51.39,
-    "timezone": "Asia/Tehran",
-    "headline": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-    "headlineUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-    "seendate": "2026-12-31T05:01:21.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-        "seendate": "2026-12-31T05:01:21.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-        "seendate": "2026-12-31T05:01:21.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
