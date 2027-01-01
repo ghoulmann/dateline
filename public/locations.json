@@ -6,15 +6,55 @@
     "lat": 23.13,
     "lon": -82.38,
     "timezone": "America/Havana",
-    "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2026-12-31T21:12:28.000Z",
-    "articleCount": 16,
+    "headline": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+    "headlineUrl": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+    "seendate": "2027-01-01T10:37:01.000Z",
+    "articleCount": 18,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
+        "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+        "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+        "seendate": "2027-01-01T10:37:01.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+        "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+        "seendate": "2027-01-01T10:37:01.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "From Havana: Cuba on edge amid fears of another US attack",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+        "seendate": "2027-01-01T08:12:45.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "From Havana: Cuba on edge amid fears of another US attack",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+        "seendate": "2027-01-01T08:12:45.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
         "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
         "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
         "seendate": "2026-12-31T21:12:28.000Z",
@@ -135,26 +175,6 @@
         "source_category": "climate-watch"
       },
       {
-        "title": "Cuba deploys military vehicle in Havana after US strike",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-        "seendate": "2026-12-31T18:16:35.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Cuba deploys military vehicle in Havana after US strike",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-        "seendate": "2026-12-31T18:16:35.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
         "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
         "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
         "seendate": "2026-12-31T05:01:20.000Z",
@@ -173,6 +193,103 @@
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      }
+    ]
+  },
+  {
+    "id": "Gaza",
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lon": 34.47,
+    "timezone": "Asia/Gaza",
+    "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2027-01-01T11:03:29.000Z",
+    "articleCount": 8,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T11:03:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T11:03:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T11:03:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T11:03:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T11:03:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T11:03:29.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
+      },
+      {
+        "title": "Israeli attacks in Gaza kill 15, including two children",
+        "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+        "seendate": "2027-01-01T08:36:29.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Israeli attacks in Gaza kill 15, including two children",
+        "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+        "seendate": "2027-01-01T08:36:29.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
@@ -274,60 +391,168 @@
     ]
   },
   {
+    "id": "Berlin",
+    "name": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lon": 13.4,
+    "timezone": "Europe/Berlin",
+    "headline": "New Year protests erupt in Berlin over house evictions",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+    "seendate": "2027-01-01T09:57:56.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "New Year protests erupt in Berlin over house evictions",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+        "seendate": "2027-01-01T09:57:56.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "New Year protests erupt in Berlin over house evictions",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+        "seendate": "2027-01-01T09:57:56.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "San Antonio",
+    "name": "San Antonio",
+    "country": "US",
+    "lat": 29.42,
+    "lon": -98.49,
+    "timezone": "America/Chicago",
+    "headline": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+    "headlineUrl": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+    "seendate": "2027-01-01T07:19:03.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+        "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+        "seendate": "2027-01-01T07:19:03.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+        "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+        "seendate": "2027-01-01T07:19:03.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Beirut",
+    "name": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "timezone": "Asia/Beirut",
+    "headline": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+    "seendate": "2027-01-01T06:48:22.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+        "seendate": "2027-01-01T06:48:22.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+        "seendate": "2027-01-01T06:48:22.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Madrid",
+    "name": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lon": -3.7,
+    "timezone": "Europe/Madrid",
+    "headline": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+    "headlineUrl": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+    "seendate": "2027-01-01T06:02:08.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+        "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+        "seendate": "2027-01-01T06:02:08.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+        "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+        "seendate": "2027-01-01T06:02:08.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
     "id": "Tehran",
     "name": "Tehran",
     "country": "IR",
     "lat": 35.69,
     "lon": 51.39,
     "timezone": "Asia/Tehran",
-    "headline": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-    "headlineUrl": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-    "seendate": "2027-01-01T00:16:17.000Z",
-    "articleCount": 6,
+    "headline": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "headlineUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+    "seendate": "2026-12-31T20:51:03.000Z",
+    "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
-      {
-        "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-        "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-        "seendate": "2027-01-01T00:16:17.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-        "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-        "seendate": "2027-01-01T00:16:17.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-        "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-        "seendate": "2027-01-01T00:00:00.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-        "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-        "seendate": "2027-01-01T00:00:00.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
       {
         "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
         "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
@@ -382,80 +607,6 @@
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-    "headlineUrl": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-    "seendate": "2026-12-29T20:01:57.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-        "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-        "seendate": "2026-12-29T20:01:57.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-        "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-        "seendate": "2026-12-29T20:01:57.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Lima",
-    "name": "Lima",
-    "country": "PE",
-    "lat": -12.05,
-    "lon": -77.04,
-    "timezone": "America/Lima",
-    "headline": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-    "headlineUrl": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-    "seendate": "2026-12-29T13:35:23.000Z",
-    "articleCount": 2,
-    "categories": [
-      "climate-watch"
-    ],
-    "articles": [
-      {
-        "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-        "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-        "seendate": "2026-12-29T13:35:23.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-        "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-        "seendate": "2026-12-29T13:35:23.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "climate-watch"
         ],
         "source_category": "democracy-crisis"
       }
