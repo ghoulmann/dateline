@@ -9,7 +9,7 @@
     "headline": "Inside Havana shipyard targeted by US strikes",
     "headlineUrl": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&amp;at_campaign=rss",
     "seendate": "2027-01-01T17:12:38.000Z",
-    "articleCount": 20,
+    "articleCount": 18,
     "categories": [
       "armed-conflict"
     ],
@@ -193,26 +193,103 @@
           "armed-conflict"
         ],
         "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "New York",
+    "name": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "headline": "Several injured after truck explodes in New York",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+    "seendate": "2027-01-01T21:49:52.000Z",
+    "articleCount": 8,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Several injured after truck explodes in New York",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+        "seendate": "2027-01-01T21:49:52.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
       },
       {
-        "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-        "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-        "seendate": "2026-12-31T05:01:20.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Several injured after truck explodes in New York",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+        "seendate": "2027-01-01T21:49:52.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T20:38:39.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T20:38:39.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T20:38:39.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "natural-disaster"
+      },
+      {
+        "title": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T20:38:39.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "political-repression"
       },
       {
-        "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-        "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-        "seendate": "2026-12-31T05:01:20.000Z",
-        "source_domain": "nytimes.com",
+        "title": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T20:38:39.000Z",
+        "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T20:38:39.000Z",
+        "source_domain": "bbc.co.uk",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "climate-watch"
       }
     ]
   },
@@ -223,78 +300,18 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2027-01-01T20:09:27.000Z",
+    "headline": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+    "headlineUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+    "seendate": "2027-01-01T23:38:05.000Z",
     "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:09:27.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:09:27.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
-      {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:09:27.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "natural-disaster"
-      },
-      {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:09:27.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:09:27.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      },
-      {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:09:27.000Z",
-        "source_domain": "bbc.co.uk",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "climate-watch"
-      },
-      {
         "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
         "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-        "seendate": "2027-01-01T20:00:17.000Z",
+        "seendate": "2027-01-01T23:38:05.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -304,44 +321,7 @@
       {
         "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
         "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-        "seendate": "2027-01-01T20:00:17.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Kyiv",
-    "name": "Kyiv",
-    "country": "UA",
-    "lat": 50.45,
-    "lon": 30.52,
-    "timezone": "Europe/Kyiv",
-    "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-    "headlineUrl": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-    "seendate": "2026-12-30T21:07:10.000Z",
-    "articleCount": 8,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-        "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-        "seendate": "2026-12-30T21:07:10.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-        "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-        "seendate": "2026-12-30T21:07:10.000Z",
+        "seendate": "2027-01-01T23:38:05.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -349,9 +329,9 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T13:02:34.000Z",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T22:20:53.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -359,9 +339,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T13:02:34.000Z",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T22:20:53.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -369,9 +349,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T13:02:34.000Z",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T22:20:53.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -379,9 +359,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T13:02:34.000Z",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T22:20:53.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -389,9 +369,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T13:02:34.000Z",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T22:20:53.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -399,9 +379,9 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2026-12-30T13:02:34.000Z",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2027-01-01T22:20:53.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -498,24 +478,24 @@
     ]
   },
   {
-    "id": "New York",
-    "name": "New York",
-    "country": "US",
-    "lat": 40.71,
-    "lon": -74.01,
-    "timezone": "America/New_York",
-    "headline": "Truck explosion in New York City injures eight people",
-    "headlineUrl": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
-    "seendate": "2027-01-01T20:38:39.000Z",
+    "id": "Kyiv",
+    "name": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "timezone": "Europe/Kyiv",
+    "headline": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+    "headlineUrl": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+    "seendate": "2026-12-30T13:02:34.000Z",
     "articleCount": 6,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "Truck explosion in New York City injures eight people",
-        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:38:39.000Z",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -523,9 +503,9 @@
         "source_category": "armed-conflict"
       },
       {
-        "title": "Truck explosion in New York City injures eight people",
-        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:38:39.000Z",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -533,9 +513,9 @@
         "source_category": "humanitarian"
       },
       {
-        "title": "Truck explosion in New York City injures eight people",
-        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:38:39.000Z",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -543,9 +523,9 @@
         "source_category": "natural-disaster"
       },
       {
-        "title": "Truck explosion in New York City injures eight people",
-        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:38:39.000Z",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -553,9 +533,9 @@
         "source_category": "political-repression"
       },
       {
-        "title": "Truck explosion in New York City injures eight people",
-        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:38:39.000Z",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
@@ -563,14 +543,108 @@
         "source_category": "democracy-crisis"
       },
       {
-        "title": "Truck explosion in New York City injures eight people",
-        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
-        "seendate": "2027-01-01T20:38:39.000Z",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "seendate": "2026-12-30T13:02:34.000Z",
         "source_domain": "bbc.co.uk",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "climate-watch"
+      }
+    ]
+  },
+  {
+    "id": "Jerusalem",
+    "name": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lon": 35.23,
+    "timezone": "Asia/Jerusalem",
+    "headline": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+    "headlineUrl": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+    "seendate": "2027-01-02T00:34:37.000Z",
+    "articleCount": 4,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+        "seendate": "2027-01-02T00:34:37.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "political-repression"
+      },
+      {
+        "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+        "seendate": "2027-01-02T00:34:37.000Z",
+        "source_domain": "nytimes.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "democracy-crisis"
+      },
+      {
+        "title": "Explosions reported in Tel Aviv and Jerusalem",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+        "seendate": "2027-01-02T00:24:43.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Explosions reported in Tel Aviv and Jerusalem",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+        "seendate": "2027-01-02T00:24:43.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
+    "id": "Baghdad",
+    "name": "Baghdad",
+    "country": "IQ",
+    "lat": 33.31,
+    "lon": 44.36,
+    "timezone": "Asia/Baghdad",
+    "headline": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+    "seendate": "2027-01-02T02:47:19.000Z",
+    "articleCount": 2,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+        "seendate": "2027-01-02T02:47:19.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+        "seendate": "2027-01-02T02:47:19.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
       }
     ]
   },
@@ -612,98 +686,24 @@
     ]
   },
   {
-    "id": "Jerusalem",
-    "name": "Jerusalem",
-    "country": "IL",
-    "lat": 31.77,
-    "lon": 35.23,
-    "timezone": "Asia/Jerusalem",
-    "headline": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-    "seendate": "2027-01-01T19:23:44.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-        "seendate": "2027-01-01T19:23:44.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-        "seendate": "2027-01-01T19:23:44.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
-    "id": "Istanbul",
-    "name": "Istanbul",
-    "country": "TR",
-    "lat": 41.01,
-    "lon": 28.98,
-    "timezone": "Europe/Istanbul",
-    "headline": "Tens of thousands rally in Istanbul in support of Palestine",
-    "headlineUrl": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-    "seendate": "2027-01-01T15:14:24.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Tens of thousands rally in Istanbul in support of Palestine",
-        "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-        "seendate": "2027-01-01T15:14:24.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Tens of thousands rally in Istanbul in support of Palestine",
-        "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-        "seendate": "2027-01-01T15:14:24.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      }
-    ]
-  },
-  {
     "id": "Tehran",
     "name": "Tehran",
     "country": "IR",
     "lat": 35.69,
     "lon": 51.39,
     "timezone": "Asia/Tehran",
-    "headline": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-    "headlineUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-    "seendate": "2026-12-31T20:51:03.000Z",
+    "headline": "Explosions are heard in Tehran.",
+    "headlineUrl": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+    "seendate": "2027-01-02T00:41:56.000Z",
     "articleCount": 2,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
       {
-        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-        "seendate": "2026-12-31T20:51:03.000Z",
+        "title": "Explosions are heard in Tehran.",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+        "seendate": "2027-01-02T00:41:56.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
@@ -711,78 +711,14 @@
         "source_category": "political-repression"
       },
       {
-        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-        "seendate": "2026-12-31T20:51:03.000Z",
+        "title": "Explosions are heard in Tehran.",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+        "seendate": "2027-01-02T00:41:56.000Z",
         "source_domain": "nytimes.com",
         "categories": [
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Tel Aviv",
-    "name": "Tel Aviv",
-    "country": "IL",
-    "lat": 32.09,
-    "lon": 34.77,
-    "timezone": "Asia/Jerusalem",
-    "headline": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-    "headlineUrl": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-    "seendate": "2026-12-30T20:05:08.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-        "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-        "seendate": "2026-12-30T20:05:08.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-        "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-        "seendate": "2026-12-30T20:05:08.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Quito",
-    "name": "Quito",
-    "country": "EC",
-    "lat": -0.18,
-    "lon": -78.47,
-    "timezone": "America/Guayaquil",
-    "headline": "Ella Langley describes ‘rough’ early 20s living off of ‘gas station taquitos and tequila’ before mega success",
-    "headlineUrl": "https://www.foxnews.com/entertainment/ella-langley-describes-rough-early-20s-living-off-gas-station-taquitos-tequila-before-mega-success",
-    "seendate": "2026-12-29T13:00:22.000Z",
-    "articleCount": 1,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Ella Langley describes ‘rough’ early 20s living off of ‘gas station taquitos and tequila’ before mega success",
-        "url": "https://www.foxnews.com/entertainment/ella-langley-describes-rough-early-20s-living-off-gas-station-taquitos-tequila-before-mega-success",
-        "seendate": "2026-12-29T13:00:22.000Z",
-        "source_domain": "foxnews.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
       }
     ]
   }
