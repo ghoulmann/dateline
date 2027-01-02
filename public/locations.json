@@ -143,34 +143,14 @@
     "lat": 31.5,
     "lon": 34.47,
     "timezone": "Asia/Gaza",
-    "headline": "Jerusalem Daily: Israel kills people in Gaza and Iran",
-    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
-    "seendate": "2027-01-02T14:29:26.000Z",
-    "articleCount": 10,
+    "headline": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+    "headlineUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+    "seendate": "2027-01-01T23:38:05.000Z",
+    "articleCount": 8,
     "categories": [
       "armed-conflict"
     ],
     "articles": [
-      {
-        "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
-        "seendate": "2027-01-02T14:29:26.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "armed-conflict"
-      },
-      {
-        "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
-        "seendate": "2027-01-02T14:29:26.000Z",
-        "source_domain": "aljazeera.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "humanitarian"
-      },
       {
         "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
         "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
@@ -408,6 +388,63 @@
     ]
   },
   {
+    "id": "Doha",
+    "name": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lon": 51.53,
+    "timezone": "Asia/Qatar",
+    "headline": "Qatar condemns Iranian drone attack on Doha school",
+    "headlineUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+    "seendate": "2027-01-02T19:34:03.000Z",
+    "articleCount": 4,
+    "categories": [
+      "armed-conflict"
+    ],
+    "articles": [
+      {
+        "title": "Qatar condemns Iranian drone attack on Doha school",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+        "seendate": "2027-01-02T19:34:03.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Qatar condemns Iranian drone attack on Doha school",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+        "seendate": "2027-01-02T19:34:03.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      },
+      {
+        "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+        "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+        "seendate": "2027-01-02T15:14:25.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "armed-conflict"
+      },
+      {
+        "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+        "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+        "seendate": "2027-01-02T15:14:25.000Z",
+        "source_domain": "aljazeera.com",
+        "categories": [
+          "armed-conflict"
+        ],
+        "source_category": "humanitarian"
+      }
+    ]
+  },
+  {
     "id": "Seoul",
     "name": "Seoul",
     "country": "KR",
@@ -441,70 +478,6 @@
           "armed-conflict"
         ],
         "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Jerusalem",
-    "name": "Jerusalem",
-    "country": "IL",
-    "lat": 31.77,
-    "lon": 35.23,
-    "timezone": "Asia/Jerusalem",
-    "headline": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
-    "headlineUrl": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
-    "seendate": "2027-01-02T00:34:37.000Z",
-    "articleCount": 2,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
-        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
-        "seendate": "2027-01-02T00:34:37.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "political-repression"
-      },
-      {
-        "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
-        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
-        "seendate": "2027-01-02T00:34:37.000Z",
-        "source_domain": "nytimes.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "democracy-crisis"
-      }
-    ]
-  },
-  {
-    "id": "Los Angeles",
-    "name": "Los Angeles",
-    "country": "US",
-    "lat": 34.05,
-    "lon": -118.24,
-    "timezone": "America/Los_Angeles",
-    "headline": "Danica McKellar says leaving Los Angeles for Tennessee got her away from &apos;concrete and honking&apos;",
-    "headlineUrl": "https://www.foxnews.com/entertainment/danica-mckellar-leaving-los-angeles-tennessee-concrete-honking",
-    "seendate": "2026-12-29T16:00:05.000Z",
-    "articleCount": 1,
-    "categories": [
-      "armed-conflict"
-    ],
-    "articles": [
-      {
-        "title": "Danica McKellar says leaving Los Angeles for Tennessee got her away from &apos;concrete and honking&apos;",
-        "url": "https://www.foxnews.com/entertainment/danica-mckellar-leaving-los-angeles-tennessee-concrete-honking",
-        "seendate": "2026-12-29T16:00:05.000Z",
-        "source_domain": "foxnews.com",
-        "categories": [
-          "armed-conflict"
-        ],
-        "source_category": "culture-wars"
       }
     ]
   }
